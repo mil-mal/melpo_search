@@ -1,0 +1,15 @@
+pages:
+  stage: deploy
+  image: node:20-alpine
+  script:
+    # On installe Pagefind au moment du déploiement, pour que l'index
+    # soit toujours régénéré à partir des fichiers HTML présents dans le dépôt.
+    - npm install -g pagefind
+    - mkdir public
+    - cp -r index.html recherche.html pieces public/
+    - pagefind --site public
+  artifacts:
+    paths:
+      - public
+  rules:
+    - if: $CI_COMMIT_BRANCH == "main"
