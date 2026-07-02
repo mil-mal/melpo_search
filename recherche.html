@@ -3,26 +3,169 @@
 <head>
     <meta charset="UTF-8">
     <title>Recherche — Corpus Melponum</title>
-    <!-- Chemins RELATIFS : fonctionnent en local et une fois publiés sur GitLab Pages,
-         tant que cette page reste à la racine du site publié. -->
-    <link href="_pagefind/pagefind-ui.css" rel="stylesheet">
-    <script src="_pagefind/pagefind-ui.js"></script>
     <style>
-        body { font-family: sans-serif; max-width: 700px; margin: 40px auto; padding: 0 20px; }
+        body {
+            font-family: Georgia, serif;
+            max-width: 800px;
+            margin: 40px auto;
+            padding: 0 20px;
+            color: #222;
+        }
+        h1 { font-size: 1.6rem; }
+        #search-input {
+            width: 100%;
+            box-sizing: border-box;
+            font-size: 1.1rem;
+            padding: 10px 14px;
+            border: 1px solid #999;
+            border-radius: 6px;
+            margin-bottom: 8px;
+        }
+        #status {
+            font-size: 0.9rem;
+            color: #666;
+            margin-bottom: 24px;
+        }
+        .piece {
+            border-top: 1px solid #ddd;
+            padding-top: 18px;
+            margin-top: 18px;
+        }
+        .piece h2 {
+            font-size: 1.2rem;
+            margin-bottom: 2px;
+        }
+        .piece h2 a { color: #464B86; text-decoration: none; }
+        .piece h2 a:hover { text-decoration: underline; }
+        .count {
+            font-size: 0.85rem;
+            color: #777;
+            margin-bottom: 10px;
+        }
+        .occurrence {
+            background: #faf9f6;
+            border-left: 3px solid #464B86;
+            padding: 8px 12px;
+            margin-bottom: 8px;
+            font-size: 0.98rem;
+            line-height: 1.5;
+        }
+        .occurrence mark {
+            background: #ffe28a;
+            padding: 0 2px;
+            border-radius: 2px;
+        }
     </style>
 </head>
 <body>
 
     <h1>Recherche dans le corpus Melponum</h1>
-    <div id="search"></div>
+    <input id="search-input" type="text" placeholder="Tapez un mot (ex. goutte, boire, chanson...)" autofocus>
+    <div id="status"></div>
+    <div id="results"></div>
 
-    <script>
-        window.addEventListener('DOMContentLoaded', () => {
-            new PagefindUI({
-                element: "#search",
-                showSubResults: true,
-                showImages: false
+    <script type="module">
+        // Adapte ce chemin si besoin : c'est le fichier généré par la commande `pagefind`
+        const pagefind = await import('./_pagefind/pagefind.js');
+
+        const input = document.getElementById('search-input');
+        const statusEl = document.getElementById('status');
+        const resultsEl = document.getElementById('results');
+
+        // Échappe le texte brut avant de l'insérer comme HTML
+        function escapeHtml(str) {
+            return str
+                .replace(/&/g, '&amp;')
+                .replace(/</g, '&lt;')
+                .replace(/>/g, '&gt;');
+        }
+
+        // À partir du texte complet de la page (data.content) et des positions
+        // des mots trouvés (data.locations), on reconstruit UN extrait par
+        // occurrence — pas seulement un extrait global par pièce, et sans la
+        // limite de 3 sous-résultats de l'interface standard de Pagefind.
+        function buildOccurrences(content, locations, contextRadius = 9, mergeDistance = 4) {
+            if (!locations || locations.length === 0) return [];
+
+            const words = content.split(/\s+/);
+            const sorted = [...locations].sort((a, b) => a - b);
+
+            // On regroupe les positions très proches (ex. le même mot répété
+            // deux fois dans la même phrase) pour ne pas afficher deux
+            // extraits qui se chevauchent presque entièrement.
+            const groups = [];
+            let current = null;
+            for (const loc of sorted) {
+                if (current && loc - current.last <= mergeDistance) {
+                    current.locs.push(loc);
+                    current.last = loc;
+                } else {
+                    current = { locs: [loc], last: loc };
+                    groups.push(current);
+                }
+            }
+
+            return groups.map(g => {
+                const first = g.locs[0];
+                const last = g.locs[g.locs.length - 1];
+                const start = Math.max(0, first - contextRadius);
+                const end = Math.min(words.length, last + contextRadius + 1);
+                const locSet = new Set(g.locs);
+
+                const html = words.slice(start, end).map((w, i) => {
+                    const idx = start + i;
+                    const safe = escapeHtml(w);
+                    return locSet.has(idx) ? `<mark>${safe}</mark>` : safe;
+                }).join(' ');
+
+                return (start > 0 ? '… ' : '') + html + (end < words.length ? ' …' : '');
             });
+        }
+
+        async function runSearch(term) {
+            resultsEl.innerHTML = '';
+            if (!term || term.trim().length < 2) {
+                statusEl.textContent = '';
+                return;
+            }
+
+            statusEl.textContent = 'Recherche en cours…';
+            const search = await pagefind.search(term);
+
+            if (search.results.length === 0) {
+                statusEl.textContent = `Aucun résultat pour « ${term} ».`;
+                return;
+            }
+
+            const allData = await Promise.all(search.results.map(r => r.data()));
+            let totalOccurrences = 0;
+
+            const html = allData.map(data => {
+                const occurrences = buildOccurrences(data.content, data.locations);
+                totalOccurrences += occurrences.length;
+
+                const occHtml = occurrences.map(exc =>
+                    `<div class="occurrence">${exc}</div>`
+                ).join('');
+
+                return `
+                    <div class="piece">
+                        <h2><a href="${data.url}" target="_blank">${data.meta.title || data.url}</a></h2>
+                        <div class="count">${occurrences.length} occurrence${occurrences.length > 1 ? 's' : ''}</div>
+                        ${occHtml}
+                    </div>
+                `;
+            }).join('');
+
+            statusEl.textContent = `${search.results.length} pièce${search.results.length > 1 ? 's' : ''}, ${totalOccurrences} occurrence${totalOccurrences > 1 ? 's' : ''} au total pour « ${term} ».`;
+            resultsEl.innerHTML = html;
+        }
+
+        let debounceTimer;
+        input.addEventListener('input', () => {
+            clearTimeout(debounceTimer);
+            const term = input.value;
+            debounceTimer = setTimeout(() => runSearch(term), 250);
         });
     </script>
 

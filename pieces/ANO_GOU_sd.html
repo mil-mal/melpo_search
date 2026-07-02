@@ -1,0 +1,2037 @@
+<!DOCTYPE HTML>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="fr">
+   <head>
+      <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+      <title>Farce du Goutteux</title>
+      <style>
+			/* --- CONTAINER RESPONSIVE --- */
+			.melponum .container {
+			width: 100%;
+			padding-right: var(--bs-gutter-x, 0.75rem);
+			padding-left: var(--bs-gutter-x, 0.75rem);
+			margin-right: auto;
+			margin-left: auto;
+			}
+			@media (min-width: 576px)  { .melponum .container { max-width: 540px; } }
+			@media (min-width: 768px)  { .melponum .container { max-width: 720px; } }
+			@media (min-width: 992px)  { .melponum .container { max-width: 960px; } }
+			@media (min-width: 1200px) { .melponum .container { max-width: 1140px; } }
+			@media (min-width: 1400px) { .melponum .container { max-width: 1320px; } }
+			
+			/* --- HR --- */
+			.melponum hr {
+			margin: 1rem 0;
+			color: inherit;
+			background-color: currentColor;
+			border: 0;
+			opacity: 0.25;
+			}
+			.melponum hr:not([size]) { height: 1px; }
+			
+			/* --- BOUTONS DE BASE --- */
+			.melponum .btn-check {
+			position: absolute;
+			clip: rect(0, 0, 0, 0);
+			pointer-events: none;
+			}
+			
+			.melponum .btn {
+			display: inline-block;
+			font-weight: 400;
+			line-height: 1.5;
+			color: #212529;
+			text-align: center;
+			text-decoration: none;
+			vertical-align: middle;
+			cursor: pointer;
+			-webkit-user-select: none;
+			-moz-user-select: none;
+			user-select: none;
+			background-color: #fff;
+			border: 1px solid transparent;
+			padding: 0.375rem 0.75rem;
+			font-size: 1rem;
+			border-radius: 0.25rem;
+			transition: color 0.15s ease-in-out, background-color 0.15s ease-in-out, border-color 0.15s ease-in-out, box-shadow 0.15s ease-in-out;
+			}
+			
+			.melponum .btn-outline-secondary {
+			color: #6c757d;
+			border-color: #6c757d;
+			}
+			.melponum .btn-outline-secondary:hover {
+			color: #fff;
+			background-color: #6c757d;
+			border-color: #6c757d;
+			}
+			
+			.melponum .btn-check:checked + .btn-outline-secondary {
+			color: #fff;
+			background-color: #6c757d;
+			border-color: #6c757d;
+			}
+			
+			/* --- TITRES (tailles fluides) --- */
+			.melponum .h1, .melponum .h2, .melponum .h3,
+			.melponum h1, .melponum h2, .melponum h3 {
+			margin-top: 0;
+			margin-bottom: 0.5rem;
+			font-weight: 500;
+			line-height: 1.2;
+			}
+			.melponum .h1, .melponum h1 { font-size: calc(1.375rem + 1.5vw); }
+			.melponum .h2, .melponum h2 { font-size: calc(1.325rem + 0.9vw); }
+			.melponum .h3, .melponum h3 { font-size: calc(1.3rem + 0.6vw); }
+			@media (min-width: 1200px) {
+			.melponum .h1, .melponum h1 { font-size: 2.5rem; }
+			.melponum .h2, .melponum h2 { font-size: 2rem; }
+			.melponum .h3, .melponum h3 { font-size: 1.75rem; }
+			}
+			
+			/* --- FORM ELEMENTS --- */
+			.melponum button,
+			.melponum input,
+			.melponum optgroup,
+			.melponum select,
+			.melponum textarea {
+			margin: 0;
+			font-family: inherit;
+			font-size: inherit;
+			line-height: inherit;
+			}
+		</style>
+      <style>
+			/* --- BASE --- */
+			.melponum {
+				margin: 0;
+				font-family: var(--bs-font-sans-serif);
+				font-size: 1rem;
+				font-weight: 400;
+				line-height: 1.5;
+				color: #212529;
+				background-color: #fff;
+				-webkit-text-size-adjust: 100%;
+				-webkit-tap-highlight-color: transparent;
+			}
+
+			.melponum *,
+			.melponum ::after,
+			.melponum ::before {
+				box-sizing: border-box;
+			}
+
+			/* --- CONTAINER (surcharge métier) --- */
+			.melponum .container {
+				font-family: Garamond;
+				padding-left: 2em;
+			}
+
+			/* --- TYPOGRAPHIE --- */
+			.melponum p {
+				font-size: 1.3rem;
+				margin-bottom: 0.5rem;
+				margin-top: 0.5rem;
+				text-align: justify;
+			}
+
+			.melponum .titlePage p,
+			.melponum blockquote p {
+				text-align: center;
+			}
+
+			.melponum .q p {
+				font-size: inherit;
+				margin-top: 0;
+				margin-bottom: 0.5rem;
+			}
+
+			.melponum li { font-size: 1.3rem; }
+
+			.melponum ul.resp li {
+				font-size: 1rem;
+				list-style-type: none;
+			}
+
+			/* --- TITRES (surcharges métier) --- */
+			.melponum h1 {
+				text-align: center;
+				padding: 1em;
+				font-size: 3rem;
+				font-style: italic;
+			}
+
+			.melponum h2 {
+				text-align: center;
+				padding: 1em;
+				font-size: 1.7rem;
+			}
+
+			/* Couleur didaType sur h2 */
+			.melponum div.didaType > h2 { padding: 1em; font-size: 1.7rem; color: #464B86; }
+
+			.melponum h2.intro  { text-align: left; padding: 0.2em 0; font-size: 1.5rem; font-weight: bold; }
+			.melponum h3.intro  { font-weight: bold; padding: 0.5em 0 0.2em; font-size: 1.3rem; }
+			.melponum h3.bibliography { font-weight: bold; font-size: 1.3rem; }
+			.melponum h4.intro  { font-weight: bold; padding-left: 2em; font-size: 1.3rem; padding-bottom: 0.2em; }
+			.melponum h5.intro  { font-weight: bold; padding-left: 4em; font-size: 1.3rem; padding-bottom: 0.2em; }
+			.melponum h6.intro  { font-weight: bold; padding-left: 6em; font-size: 1.3rem; padding-bottom: 0.2em; }
+
+			/* --- PAGE DE TITRE et AUTEUR --- */
+			.melponum div.titlePage { text-align: center; margin-bottom: 3em; }
+			.melponum div.author    { text-align: center; font-size: 1.5rem; margin-bottom: 1em; }
+
+			/* --- MISE EN PAGE SPÉCIALE --- */
+			.melponum .opener, .melponum .closer {
+				text-align: center;
+				padding-left: 20%;
+				padding-right: 20%;
+				font-style: italic;
+			}
+
+			.melponum .salute, .melponum .colophon, .melponum .date { display: block; }
+			.melponum .signed .date { display: inline; }
+
+			.melponum .opener .signed,
+			.melponum .closer .signed {
+				text-align: center;
+				font-size: x-large;
+				display: block;
+				margin: unset;
+			}
+			
+			
+			
+			.melponum p.split-text {
+			display: grid;
+			grid-template-columns: 350px 1fr; /* La 1ère colonne fait 150px, la 2ème prend le reste */
+			gap: 10px;
+			}
+			
+
+			
+			.melponum div.echoVerse {
+			display: table; 
+			padding:0;
+			}
+			
+			/* La ligne d'écho */
+			.melponum p.interlinear {
+			text-align: right;
+			position: relative;
+			margin: 0;
+			padding:0;
+			font-style: italic;
+			}
+			
+			.melponum span.echoLeft {
+			flex: 1; 
+			text-align: left; 
+			display: inline-block;
+			text-transform: uppercase;
+			}
+			
+			/* Le mot répété par l'écho */
+			.melponum span.echoRight {
+			padding-left: 0.5ch;
+			position: absolute;
+			white-space: nowrap;
+			}
+			
+
+	
+		
+			
+			
+			
+
+			/* --- NUMÉROS DE LIGNE ET DE PAGE --- */
+			.melponum p:has(.numline) {
+			position: relative;
+			}
+			
+			.melponum .numline {
+			color: grey;
+			font-size: 1rem;
+			position: absolute;
+			left: -40px;
+			top: 50%;
+			transform: translateY(-50%);
+			}
+			
+		
+
+			.melponum .numline_front {
+				color: grey;
+				font-size: 1rem;
+				position: absolute;
+				left: -2em;
+			}
+
+			.melponum .pageNum {
+				color: #bfbfbf;
+				font-size: 18px;
+				display: block;
+				padding-top: 0.5em;
+				padding-bottom: 0.5em;
+			}
+
+			/* --- CHOICES (orig/reg/etc.) --- */
+			.melponum .reg, .melponum .expan, .melponum .corr,
+			.melponum .orig, .melponum .abbr, .melponum .sic { display: none; }
+			.melponum .view { display: unset; }
+			.melponum .unclear-low, .melponum .gap { font-style: italic; }
+
+			/* --- BARRE DE BOUTONS (VIEW CHOICE) --- */
+			.melponum #view-choice.text-end {
+				display: flex;
+				flex-direction: column;
+				align-items: flex-end;
+				gap: 10px;
+				position: sticky;
+				top: 25px;
+				margin-left: 80%;
+				z-index: 3;
+				/* z-index > notes-container et note-contenu pour éviter superposition */
+			}
+
+			.melponum #view-choice .top-buttons {
+				display: flex;
+				gap: 5px;
+			}
+
+			.melponum #view-choice.is-sticky-fixed {
+				position: fixed;
+				top: 20px;
+				z-index: 1000;
+				white-space: nowrap;
+				right: 15px;
+				left: auto;
+			}
+			/* --- BOUTON TOGGLE NOTES (hérite de .btn, surcharge couleur) --- */
+			.melponum .toggle-notes-button {
+				display: inline-block;
+				font-weight: 400;
+				line-height: 1.5;
+				text-align: center;
+				text-decoration: none;
+				vertical-align: middle;
+				cursor: pointer;
+				-webkit-user-select: none;
+				-moz-user-select: none;
+				user-select: none;
+				background-color: #fff;
+				border: 1px solid transparent;
+				padding: 0.375rem 0.75rem;
+				font-size: 1rem;
+				border-radius: 0.25rem;
+				transition: color 0.15s ease-in-out, background-color 0.15s ease-in-out, border-color 0.15s ease-in-out, box-shadow 0.15s ease-in-out;
+			}
+			.melponum .toggle-notes-button.btn-outline-secondary {
+				color: #6c757d;
+				border-color: #6c757d;
+				background-color: #fff;
+			}
+			.melponum .toggle-notes-button.btn-outline-secondary:hover {
+				color: #fff;
+				background-color: #6c757d;
+				border-color: #6c757d;
+			}
+
+			/* --- LAYOUT TEXTE + NOTES --- */
+			.melponum .texte-avec-notes {
+				position: relative;
+				display: flex;
+				gap: 2em;
+				margin-bottom: 3em;
+				transition: all 0.3s ease;
+			}
+
+			.melponum .texte, .melponum .textWithTranslation {
+				flex: 1;
+				min-width: 0;
+				transition: width 0.3s ease;
+			}
+
+
+			/* Colonne notes — visible par défaut */
+			.melponum .notes-container {
+				width: 45%;
+				max-width: 4050px;
+				min-width: 200px;
+				flex-shrink: 0;
+				position: relative;
+				min-height: 200px;
+				opacity: 1;
+				transition: width 0.3s ease, opacity 0.3s ease;
+			}
+			
+	
+			
+			/* NOTES VISIBLE */
+			.melponum#CJG_PAN_1571 .texte-avec-notes:not(.notes-hidden) .notes-container {
+				width: 50%;
+				max-width: 50%;
+				min-width: 200px;
+			}
+			
+			.melponum#CJG_PAN_1571 .panel .texte-avec-notes:not(.notes-hidden) .notes-container {
+				width: 40%;
+				max-width: 450px;
+				min-width: 200px;
+			}
+			
+			.melponum.translation .panel .texte-avec-notes:not(.notes-hidden) .notes-container {
+				width: 35%;
+				max-width: 450px;
+				min-width: 200px;
+			}
+			
+			.melponum.translation .texte-avec-notes:not(.notes-hidden) .notes-container {
+				width: 25%;
+				max-width: 33%;
+				min-width: 200px;
+			}
+			
+			
+			/*NOTES CACHEES*/
+			/* cas général */
+			.melponum .notes-hidden .notes-container {
+				width: 0;
+				min-width: 0;
+				opacity: 0;
+				overflow: hidden;
+			}
+			/* Exception : note auteur toujours visible, même si notes masquées */
+			.melponum.translation .notes-hidden:has(.author) .notes-container {
+				width: min(450px, 25%);
+				min-width: 0;
+				opacity: 1;
+				overflow: visible;
+			}
+			
+			/* Exception : note auteur et lien video toujours visible, même si notes masquées */
+			.melponum .notes-hidden:has(.author) .notes-container, 
+			.melponum .notes-hidden:has(.link) .notes-container{
+				width: min(450px, 35%);
+				min-width: 0;
+				opacity: 1;
+				overflow: visible;
+			}
+			
+			
+			/* --- CONTENU DES NOTES --- */
+			/* div qui encadre les notes */
+			.melponum .notes-container .author,
+			.melponum .notes-container .editor {
+				text-align: left;
+				font-size: 17px;
+			}
+			
+			/* appels de note */
+			.melponum .note-trigger {
+				font-size: 0.75em;
+				vertical-align: super;
+				color: #464B86;
+				text-decoration: none;
+				margin-left: 2px;
+			}
+			.melponum .note-trigger.author { color: #212529; }
+			
+			/* contenu réel des notes */
+			.melponum .note-contenu {
+				padding: 0.2em 1em;
+				font-size: 17px;
+				font-style: italic;
+				color: #464B86;
+				display: none;
+				position: absolute;
+				left: 0;
+				width: 100%;
+				box-sizing: border-box;
+				margin: 0;
+				transition: top 0.3s ease;
+			}
+
+			.melponum .note-contenu.visible { display: block; opacity: 1; }
+			.melponum .note-contenu:not(.visible) { opacity: 0; }
+			.melponum .note-contenu.author.visible { display: block !important; }
+
+			/* Masquer les notes éditeur en mode hidden */
+			.melponum .notes-hidden .editor,
+			.melponum .notes-hidden .note-contenu.editor { display: none !important; }
+
+			/* Notes auteur toujours visibles */
+			.melponum .author.visible {
+				display: block !important;
+				opacity: 1 !important;
+				color: #212529;
+			}
+
+			/* --- ACCORDÉON --- */
+			.melponum .accordion {
+				background-color: #eee;
+				color: #444;
+				cursor: pointer;
+				padding: 1em 2.5em 1em 3em;
+				width: 100%;
+				text-align: left;
+				border: none;
+				outline: none;
+				transition: 0.4s;
+			}
+			.melponum .accordion:after { content: '\02795'; font-size: 13px; float: right; margin-left: 5px; }
+			.melponum .active:after    { content: "\2796"; }
+
+			.melponum .panel {
+				padding: 0 2.5em 1em 3.5em;
+				background-color: #eee;
+				display: none;
+				overflow: hidden;
+				font-size: 1rem;
+				text-align: justify;
+			}
+
+			.melponum .panel div.q {
+				padding-left: 3em;
+				font-size: 1.1rem;
+				padding-bottom: 1em;
+			}
+
+			/* --- DIDASCALIES --- */
+			.melponum .didaType { font-style: italic; color: #464B86; }
+			.melponum .dida { font-size: 1.3rem; font-style: italic; text-align: center; margin-left: 20%; margin-right: 20%; }
+			.melponum .right.dida { font-size: 1.3rem; font-style: italic; text-align: left; margin: 0; }
+			.melponum div.playPart,
+			.melponum div.prologue { font-style: normal; }
+			.melponum div.floating-content { text-align: justify; }
+
+			/* --- DISTRIBUTION (CASTLIST) --- */
+			.melponum .actCastList { font-size: 1.3rem; margin: 2.5%; text-align: center; }
+			.melponum .personnage { display: block; }
+			.melponum .castList { text-align: center; font-size: 1.2rem; }
+			.melponum div.castGroup { padding-bottom: 1em; padding-top: 0.5em; }
+			.melponum span.castGroup { font-size: 1.5rem; font-style: italic; }
+			.melponum span.castGroupMain { font-size: 1.7rem; font-weight: bold; }
+			.melponum .role { margin: 2.5%; padding-top: 1em; font-size: 1.4rem; text-transform: uppercase; }
+			.melponum .roleDesc { font-style: italic; }
+
+			/* COLONNES */
+			.melponum .castList .cols,
+			.melponum .front .cols,
+			.melponum:not(.castList) .cols {display: flex; gap: 2rem; margin-top: 1em;}
+			.melponum .castList .cols { justify-content: center; }
+			.melponum .front .col {flex: 1 1 200px; min-width: 100px; max-width: 100%; padding-bottom: 0.5em; box-sizing: border-box; }
+
+			/* --- ÉLÉMENTS DIVERS --- */
+			.melponum .lettrine { border: 1px #496183; font-size: 2.2rem; margin-right: 5px; }
+			.melponum .signed { text-align: right; font-size: 1.3rem; }
+			.melponum .odePart { font-size: 1.3rem; font-weight: bold; margin-bottom: 0.5em; }
+			.melponum .fin { font-size: 2rem; text-align: center; margin-top: 3em; margin-bottom: 1em; }
+			.melponum .foreignLang { font-style: italic; }
+			.melponum .superscript { vertical-align: super; font-size: smaller; }
+			.melponum .anchor { display: block; }
+			.melponum .partF {padding-left: 7em; }
+			.melponum .partM {padding-left: 3.5em;}
+			.melponum .alinea { padding-left: 2em; }
+			body[data-view-mode="miroir"] .melponum .partF {padding-left: 50%;}
+			body[data-view-mode="miroir"] .melponum .partM {padding-left: 25%;}
+			body[data-view-mode="miroir"] .melponum .alinea {padding-left: 15%;}
+			.melponum del {text-decoration: none; position: relative; display: inline-block; }
+			.melponum del::after { content: ""; position: absolute; eft: 0; width: 100%; height: 1px; background-color: black; top: 55%; }
+			.melponum .update-date { text-align: right!important; font-size:1rem!important; font-style: italic; color: grey; }
+			/*.melponum a {color:red;}
+			.melponum a.ok {color:green; font-weight:bold;}
+			.message {background-color: lightblue; padding:5px; border-radius:10px; border: solid blue 1px;}*/
+			.choice-RELECTURE{color:red; font-weight:bold;}
+			
+			/* --- VIDEO CENHTOR --- */
+			.melponum .videoCenhtor {
+				font-size: 18px;
+				color: #6c757d;
+				background-color: #fff;
+				padding: .375rem .75rem;
+				border-radius: .25rem;
+				border: solid 1px #6c757d;
+				width: max-content;
+			}
+			.melponum .videoCenhtor > a { text-decoration: none; color: inherit; }
+			.melponum .videoCenhtor:hover {
+				color: #fff;
+				background-color: #6c757d;
+				border-color: #6c757d;
+				padding: .375rem .75rem;
+				border-radius: .25rem;
+			}
+
+			/* --- BIBLIOGRAPHIE --- */
+			.melponum p.bibl, .melponum div.bibl { font-size: 1.15rem; }
+			.melponum span.holdings { padding-left: 1em; display: block; }
+			.melponum span.listbiblio { display: block; }
+			.melponum div.listBibl { padding-top: 1em; padding-bottom: 1em; }
+			.melponum div.listBibl div.listBibl { padding-top: 0.3em; }
+
+			/* --- ILLUSTRATIONS --- */
+			.melponum .illust-center { text-align: center; }
+			.melponum div.illust-left { text-align: left; }
+			.melponum img.illust-signed { width: 200px; }
+			.melponum img.illust-portee { width: 500px; }
+			.melponum img.illust-titlePage { width: 200px; }
+			.melponum img { border-radius: 4px; }
+
+			/* --- TABLEAUX --- */
+			.melponum table, .melponum th, .melponum td { border: 1px solid black; border-collapse: collapse; }
+			.melponum th, .melponum td { padding: 0.3em; }
+			.melponum table { margin-bottom: 0.7em; }
+
+			
+			
+			/* TRAITEMENT DES TRADUCTIONS*/
+			/*pour les traductions dans PAN : parties traduites dans un pièce standard*/
+			.trad-row {
+			display: grid;
+			grid-template-columns: 1fr 1fr;
+			gap: 2rem;
+			align-items: start;
+			margin-bottom: 0.2rem;
+			}
+		
+			/*pour les pièces complètes traduites*/
+			.melponum .play-content .source {
+			margin-right: 1em;
+			}
+			
+		
+						
+			.melponum .tradBlock {
+			display: grid;
+			grid-template-columns: 1fr 1fr; /* 2 colonnes de taille identique */
+			gap: 5em; /* L'espace (gouttière) entre le latin et le français */
+			align-items: start; /* Aligne le texte en haut si un vers est plus long que l'autre */
+			margin-bottom: 0.2rem; /* Léger espace entre chaque vers */
+			}
+			
+			.melponum .tradBlock.entete {
+			display: grid;
+			grid-template-columns: 1fr 1fr; /* 2 colonnes de taille identique */
+			gap: 2rem; /* L'espace (gouttière) entre le latin et le français */
+			align-items: end; /* Aligne le texte en haut si un vers est plus long que l'autre */
+			margin-bottom: 0.2rem; /* Léger espace entre chaque vers */
+			}
+			
+			
+			/* --- GESTION DE L'AFFICHAGE MIROIR / SOURCE / CIBLE --- */
+			/* En mode source ou cible, on passe sur 1 seule colonne */
+			body[data-view-mode="source"] .melponum .tradBlock,
+			body[data-view-mode="target"] .melponum .tradBlock {
+			grid-template-columns: 1fr !important;
+			}
+			
+			/* Masquage du texte en mode Source */
+			body[data-view-mode="source"] .melponum .tradBlock .target {
+			display: none !important;
+			}
+			
+			/* Masquage du texte en mode Cible */
+			body[data-view-mode="target"] .melponum .tradBlock .source {
+			display: none !important;
+			}
+			
+			
+		
+			
+		
+			
+			
+			
+			/*MEDIA MAX-WIDTH*/
+			@media (max-width: 575px) {
+			.melponum #view-choice.is-sticky-fixed { right: 15px; left: auto; }
+			}
+			@media (max-width: 768px) {
+			.melponum p.split-text {display: flex; justify-content: space-between; align-items: center; max-width: 500px; width: 100%;}
+			.melponum p.split-text span.left{margin-right: 15px;}
+			.melponum .tradBlock, .melponum .tradBlock.entete {grid-template-columns: 1fr; gap: 0.5rem; margin-bottom: 1.5rem;}
+			body[data-view-mode="miroir"] .melponum .tradBlock .source {color:brown; }
+			}
+			@media (max-width:   992px) {
+			.melponum span.echoRight {position: static; }
+			
+			}
+			
+			/*MEDIA MAX-WIDTH*/
+			@media (min-width: 576px) {
+			.melponum #view-choice.is-sticky-fixed { right: calc(50% - 280px); left: auto; }
+			}
+			@media (min-width: 768px) {
+			.melponum #view-choice.is-sticky-fixed { right: calc(50% - 370px); left: auto; }
+			}
+			@media (min-width: 992px) {
+			.melponum #view-choice.is-sticky-fixed { right: calc(50% - 490px); left: auto; }
+			}
+			@media (min-width: 1200px) {
+			.melponum #view-choice.is-sticky-fixed { right: calc(50% - 580px); left: auto; }
+			}
+			
+		</style>
+   </head>
+   <body style="margin-bottom: 15px;">
+      <div class="melponum" id="ANO_GOU_sd" data-pagefind-body>
+         <div class="container">
+            <h1>Farce du Goutteux</h1>
+            <div class="author">par Anonyme (sd)<br><br></div>
+            <div>
+               <ul class="resp">
+                  <li><span style="font-weight:bold;">Pré-édition</span></li>
+                  <li><span>Transcription</span> : Lorenzo Giubboni </li>
+                  <li><span>Modernisation et Encodage</span> : Nina Hugot</li>
+                  <li><span>Annotation</span> : Nina Hugot et Lorenzo Giubboni </li>
+                  <li><span style="font-weight: 400;">Relecture</span> : Nina Hugot et Milène Mallevays</li>
+               </ul>
+            </div>
+            <p class="update-date">Dernière mise à jour : <time datetime="2026-05-06">06-05-2026</time></p>
+            <hr>
+            <div class="text-end" id="view-choice">
+               <div class="top-buttons"><input class="btn-check" id="orig-view" name="options-view" type="radio"><label class="btn btn-outline-secondary" for="orig-view">Original</label><input class="btn-check" id="reg-view" name="options-view" type="radio"><label class="btn btn-outline-secondary" for="reg-view">Modernisé</label></div><span class="toggle-notes-button btn btn-outline-secondary" id="toggle-all-notes-button">Afficher les notes</span><br><br></div>
+            <div class="titlePage">
+               <div class="texte-avec-notes notes-hidden">
+                  <div class="texte">
+                     				
+                     					<span class="main"><span style="font-size:xx-large">FArce nou-<br>velle <span class="orig">tresbonne</span><span class="reg"> très bonne</span> et fort joyeu-<br> se.<span class="note-trigger" data-id="note-1">1</span></span></span>
+                     					<span class="sub"><span style="font-size:xx-large">À <span class="orig">troys</span><span class="reg">trois</span>
+                           							<span class="orig">personnaiges</span><span class="reg">personnages</span>. C’<span class="orig">estassavoir</span><span class="reg">est à savoir</span>.</span></span>
+                     				
+                     			</div>
+                  <div class="notes-container">
+                     <div class="note-contenu editor" data-id="note-1">[1]  L’édition de référence pour ce travail de
+                        									transcription est la seule édition ancienne qui est connue de cette farce,
+                        anonyme
+                        									et sans titre&nbsp;: Farce nouuelle tresbōne et fort ioyeuse. A troys personnaiges.
+                        									Cestassauoir. Maistre Mimin le gouteux. Son <span class="orig">varlet</span><span class="reg">valet</span> Richard lepele sourd. Et le chaussetier, s.l.n.d., en Recueil du British
+                        									Museum, cote C. 20. e.13. (35.), conservé à la British Library. J’ai consulté
+                        le
+                        									texte de cette pièce d’après l’édition en fac-similé du Recueil du British
+                        Museum
+                        								&nbsp;: Le Recueil du British Museum&nbsp;: fac-similé des soixante-quatre pièces de
+                        									l'original, précédé d'une introduction par Halina Lewicka, avec un résumé
+                        de
+                        									l'avant-propos en anglais, Genève, Slatkine Reprints, 1970, pièce n. XXXV.</div>
+                  </div>
+               </div>
+            </div>
+            <div class="front"><br><div class="texte-avec-notes notes-hidden">
+                  <div class="texte">
+                     <div class="castList">
+                        				
+                        <h2>Les personnages</h2>
+                        				<span class="personnage">
+                           					
+                           						<span class="orig">Maistre</span><span class="reg">Maître</span> Mimin
+                           					, <span class="roleDesc">le <span class="orig">gouteux</span><span class="reg">goutteux</span>. </span>
+                           				</span>
+                        				<span class="personnage">
+                           					Son <span class="orig">varlet</span><span class="reg">valet</span> Richard
+                           					<span class="roleDesc"> <span class="orig">lepele</span><span class="reg">le pelé</span> sourd.</span>
+                           				</span>
+                        				<span class="personnage">
+                           					Et le chaussetier.
+                           				</span>
+                        				
+                        			</div>
+                  </div>
+                  <div class="notes-container"></div>
+               </div>
+            </div>
+            <div class="play-content">
+               <div class="texte-avec-notes notes-hidden">
+                  <div class="texte">
+                     			<span class="pageNum">--- A1r° ---</span>
+                     			
+                     <div class="dida"><span class="orig">Cy</span><span class="reg">Ci</span> commence</div>
+                     			
+                     <div class="character_line">
+                        				
+                        <p class="role"> le <span class="orig">gouteux</span><span class="reg">goutteux</span>.</p>
+                        				
+                        <p><span class="orig">He</span><span class="reg">Hé</span>
+                           					<span class="orig">dieu</span><span class="reg">Dieu</span>
+                           					<span class="orig">helas</span><span class="reg">hélas</span>
+                           					<span class="orig">mauldicte</span><span class="reg">maudite</span> goutte</p>
+                        				
+                        <p>Que tant mon <span class="orig">povre</span><span class="reg">pauvre</span>
+                           					<span class="orig">cueur</span><span class="reg">cœur</span>
+                           					<span class="orig">desgouste</span><span class="reg">dégoutte</span></p>
+                        				
+                        <p><span class="orig">Fault </span><span class="reg">Faut-</span>il que par toi <span class="orig">cy</span><span class="reg">ci</span> je meure</p>
+                        				
+                        <p>Mon <span class="orig">varlet</span><span class="reg">valet</span>
+                           					<span class="orig">hau</span><span class="reg">ho</span>
+                           					<span class="orig">vienca</span><span class="reg">viens çà</span>
+                           					<span class="orig">escouste</span><span class="reg">écoute</span></p>
+                        				
+                        <p><span class="numline">5</span>Va moi <span class="orig">querir</span><span class="reg">quérir</span>
+                           					<span class="orig">quoy</span><span class="reg">quoi</span> qu’il me <span class="orig">couste</span><span class="reg">coûte</span></p>
+                        				
+                        <p><span class="orig">Ung</span><span class="reg">Un</span>
+                           					<span class="orig">medecin</span><span class="reg">médecin</span>&nbsp;: et sans demeure.</p>
+                        			</div>
+                     			
+                     <div class="character_line">
+                        				
+                        <p class="role">Le <span class="orig">varlet</span><span class="reg">valet</span> sourd.</p>
+                        				
+                        <p>Monsieur <span class="orig">quant</span><span class="reg">quand</span> la grappe fut meure<span class="note-trigger" data-id="note-2">2</span></p>
+                        				
+                        <p>Incontinent l’on <span class="orig">vendengea</span><span class="reg">vendangea</span>&nbsp;:</p>
+                        				
+                        <p>Gargantua <span class="orig">beut</span><span class="reg">but</span> et <span class="orig">mengea</span><span class="reg">mangea</span></p>
+                        				
+                        <p><span class="numline">10</span>À son <span class="orig">desjeuner</span><span class="reg">déjeuner</span>
+                           					<span class="orig">seullement</span><span class="reg">seulement</span></p>
+                        				
+                        <p>Douze vingt miches de <span class="orig">fourment</span><span class="reg">froment</span></p>
+                        				
+                        <p><span class="orig">Ung</span><span class="reg">Un</span>
+                           					<span class="orig">beuf</span><span class="reg">bœuf</span> deux moutons et <span class="orig">ung</span><span class="reg">un</span> veau</p>
+                        				
+                        <p>Et si a mis du vin nouveau</p>
+                        				
+                        <p>À deux <span class="orig">petis</span><span class="reg">petits</span>
+                           					<span class="orig">traictz</span><span class="reg">traits</span> dans sa trippe</p>
+                        				
+                        <p><span class="numline">15</span>Deux <span class="orig">poincons</span><span class="reg">poinçons</span> avec une pipe</p>
+                        				
+                        <p>En attendant qu’on <span class="orig">deust</span><span class="reg">dût</span>
+                           					<span class="orig">disner</span><span class="reg">dîner</span>.</p>
+                        			</div>
+                     			
+                     <div class="character_line">
+                        				
+                        <p class="role">Le <span class="orig">gouteux</span><span class="reg">goutteux</span>.</p>
+                        				
+                        <p>J’ai bien cause de <span class="orig">me </span><span class="reg">m’</span>indigner&nbsp;:</p>
+                        				
+                        <p>Contre <span class="orig">toy</span><span class="reg">toi</span> sourd de dieu <span class="orig">mauldit</span><span class="reg">maudit</span>,</p>
+                        				
+                        <p><span class="orig">Entens </span><span class="reg">Entends-</span>tu point que je t’<span class="orig">ay</span><span class="reg">ai</span> dit</p>
+                        				
+                        <p><span class="numline">20</span>Va <span class="orig">moy</span><span class="reg">moi</span> chercher <span class="orig">ung</span><span class="reg">un</span>
+                           					<span class="orig">medecin</span><span class="reg">médecin</span></p>
+                        				
+                        <p>Ou me viens chauffer <span class="orig">ung</span><span class="reg">un</span>
+                           					<span class="orig">bacin</span><span class="reg">bassin</span></p>
+                        				
+                        <p>Tant tu me <span class="orig">faictz</span><span class="reg">fais</span> crier et braire.</p>
+                        			</div>
+                     			
+                     <div class="character_line">
+                        				
+                        <p class="role">Le <span class="orig">varlet</span><span class="reg">valet</span></p>
+                        				
+                        <p>Mon serment j’en <span class="orig">croy</span><span class="reg">crois</span> le libraire</p>
+                        				
+                        <p>Il m’a <span class="orig">couste</span><span class="reg">coûté</span> six <span class="orig">karolus</span><span class="reg">carolus</span>.</p>
+                        			</div>
+                     			
+                     <div class="character_line">
+                        				
+                        <p class="role">Le <span class="orig">gouteux</span><span class="reg">goutteux</span>.</p>
+                        				
+                        <p><span class="numline">25</span><span class="orig">Sourdault</span><span class="reg">Sourdaud</span> va <span class="orig">querir</span><span class="reg">quérir</span>
+                           					<span class="orig">ung</span><span class="reg">un</span> bolus</p>
+                        				
+                        <p>Et <span class="orig">ung</span><span class="reg">un</span>
+                           					<span class="orig">cyrot</span><span class="reg">sirop</span> bien <span class="orig">delye</span><span class="reg">délié</span>.</p>
+                        			</div>
+                     			
+                     <div class="character_line">
+                        				
+                        <p class="role">Le <span class="orig">varlet</span><span class="reg">valet</span>.</p>
+                        				
+                        <p>J’en eusse <span class="orig">prins</span><span class="reg">pris</span>
+                           					<span class="orig">ung</span><span class="reg">un</span>
+                           					<span class="orig">relye</span><span class="reg">relié</span>&nbsp;:</p>
+                        				
+                        <p>Mais il <span class="orig">eust</span><span class="reg">eût</span>
+                           					<span class="orig">couste</span><span class="reg">coûté</span>
+                           					<span class="orig">davantaige</span><span class="reg">davantage</span>.</p>
+                        			</div>
+                     			
+                     <div class="character_line">
+                        				
+                        <p class="role">Le <span class="orig">gouteux</span><span class="reg">goutteux</span>.</p>
+                        				
+                        <p><span class="orig">Faictz </span><span class="reg">Fais-</span><span class="orig">moy</span><span class="reg">moi</span> faire quelque <span class="orig">potaige</span><span class="reg">potage</span></p>
+                        				<span class="pageNum">--- A1v° ---</span>
+                        				
+                        <p><span class="numline">30</span>Au <span class="orig">medecin</span><span class="reg">médecin</span>
+                           					<span class="orig">entens </span><span class="reg">entends-</span>tu bien</p>
+                        				
+                        <p>Mon <span class="orig">varlet</span><span class="reg">valet</span> sourd va et <span class="orig">revien</span><span class="reg">reviens</span></p>
+                        				
+                        <p>Auras<span class="orig"> </span><span class="reg">-</span>tu point l’<span class="orig">esperit</span><span class="reg">esprit</span> ouvert.</p>
+                        			</div>
+                     			
+                     <div class="character_line">
+                        				
+                        <p class="role">Le <span class="orig">varlet</span><span class="reg">valet</span>.</p>
+                        				
+                        <p>Vous voulez donc qu’il soit couvert</p>
+                        				
+                        <p>De <span class="orig">cuyr</span><span class="reg">cuir</span> ou de fort parchemin.</p>
+                        			</div>
+                     			
+                     <div class="character_line">
+                        				
+                        <p class="role">Le <span class="orig">gouteux</span><span class="reg">goutteux</span>.</p>
+                        				
+                        <p><span class="numline">35</span><span class="orig">Helas</span><span class="reg">Hélas</span> je suis bien <span class="orig">prins</span><span class="reg">pris</span> sans vert</p>
+                        				
+                        <p><span class="orig">Mourray</span><span class="reg">Mourai-</span>je <span class="orig">icy</span><span class="reg">ici</span> en <span class="orig">etermin</span><span class="reg">étermin</span><span class="note-trigger" data-id="note-3">3</span></p>
+                        				
+                        <p>Par ce <span class="orig">meschant</span><span class="reg">méchant</span>
+                           					<span class="orig">varlet</span><span class="reg">valet</span>
+                           					<span class="orig">sourdault</span><span class="reg">sourdaud</span>.</p>
+                        			</div>
+                     			
+                     <div class="character_line">
+                        				
+                        <p class="role">Le <span class="orig">varlet</span><span class="reg">valet</span>.</p>
+                        				
+                        <p>Le libraire n’est point <span class="orig">lourdault</span><span class="reg">lourdaud</span></p>
+                        				
+                        <p>Couvert sera mignonnement</p>
+                        				
+                        <p><span class="numline">40</span>Tenez<span class="orig"> </span><span class="reg">-</span>vous <span class="orig">tousjours</span><span class="reg">toujours</span>
+                           					<span class="orig">chauldement</span><span class="reg">chaudement</span></p>
+                        				
+                        <p>Car j’<span class="orig">entens</span><span class="reg">entends</span>
+                           					<span class="orig">tresbien</span><span class="reg">très bien</span>
+                           					<span class="orig">vostre</span><span class="reg">votre</span> affaire</p>
+                        				
+                        <p>Et du livre laissez<span class="orig"> moy</span><span class="reg">-moi</span> faire</p>
+                        				
+                        <p>Vous en aurez du passetemps</p>
+                        				
+                        <div class="dida">Vadit.</div>
+                        			</div>
+                     			
+                     <div class="character_line">
+                        				
+                        <p class="role">Le <span class="orig">gouteux</span><span class="reg">goutteux</span>.</p>
+                        				
+                        <p>De mourir <span class="orig">icy</span><span class="reg">ici</span> je m’<span class="orig">atens</span><span class="reg">attends</span></p>
+                        				
+                        <p><span class="numline">45</span>Car je n’<span class="orig">ay</span><span class="reg">ai</span> plus sang <span class="orig">ne</span><span class="reg">ni</span> couleur</p>
+                        				
+                        <p>Tu m’<span class="orig">agraves</span><span class="reg">aggraves</span> bien ma douleur</p>
+                        				
+                        <p>Oncques pauvre <span class="orig">paralitique</span><span class="reg">paralytique</span></p>
+                        				
+                        <p>Ne fut tant que je suis <span class="orig">ethique</span><span class="reg">étique</span><span class="note-trigger" data-id="note-4">4</span></p>
+                        				
+                        <p>À crier je me romps la <span class="orig">teste</span><span class="reg">tête</span></p>
+                        				
+                        <p><span class="numline">50</span><span class="orig">Helas</span><span class="reg">Hélas</span>
+                           					<span class="orig">ung</span><span class="reg">un</span> homme est bien <span class="orig">beste</span><span class="reg">bête</span></p>
+                        				
+                        <p>Qui <span class="orig">prent</span><span class="reg">prend</span> servant à sourde oreille</p>
+                        				
+                        <p>C’est une <span class="orig">teste</span><span class="reg">tête</span> nompareille</p>
+                        				
+                        <p>Et qui n’entend <span class="orig">ne</span><span class="reg">ni</span>
+                           					<span class="orig">my</span><span class="reg">mi</span>
+                           					<span class="orig">ne</span><span class="reg">ni</span> gourd<span class="note-trigger" data-id="note-5">5</span></p>
+                        				
+                        <p>Que <span class="orig">mauldit</span><span class="reg">maudit</span> de dieu soit le sourd</p>
+                        				
+                        <p><span class="numline">55</span>Et qui oncques le me adressa</p>
+                        				
+                        <p>Jamais que mal ne me brassa</p>
+                        				
+                        <p>Il <span class="orig">cognoist</span><span class="reg">connaît</span> bien que suis malade</p>
+                        				
+                        <p>Et que <span class="orig">nuyt</span><span class="reg">nuit</span> et jour ne repose</p>
+                        				
+                        <p>Il me vient <span class="orig">lyre</span><span class="reg">lire</span> une <span class="orig">balade</span><span class="reg">ballade</span></p>
+                        				
+                        <p><span class="numline">60</span>Propos ne tient d’<span class="orig">aulcune</span><span class="reg">aucune</span> chose</p>
+                        				
+                        <p>Ha <span class="orig">nostre</span><span class="reg">notre</span>
+                           					<span class="orig">dame de briose</span><span class="reg">Dame de Briose</span><span class="note-trigger" data-id="note-6">6</span></p>
+                        				
+                        <p>Je suis de lui mal <span class="orig">rencontre</span><span class="reg">rencontré</span>.</p>
+                        			</div>
+                     			
+                     <div class="character_line">
+                        				
+                        <p class="role">Le <span class="orig">varlet</span><span class="reg">valet</span>.</p>
+                        				
+                        <p>Or <span class="orig">ca</span><span class="reg">çà</span> il est tout <span class="orig">acoustre</span><span class="reg">accoutré</span></p>
+                        				
+                        <p><span class="orig">Vostre</span><span class="reg">Votre</span> livre est bien <span class="orig">empoint</span><span class="reg">en point</span>.</p>
+                        			</div>
+                     			
+                     <div class="character_line">
+                        				
+                        <p class="role">Le <span class="orig">gouteux</span><span class="reg">goutteux</span>.</p>
+                        				
+                        <p><span class="numline">65</span><span class="orig">Voyre</span><span class="reg">Voire</span> bien&nbsp;: <span class="orig">amaines </span><span class="reg">amènes-</span>tu point</p>
+                        				
+                        <p>De <span class="orig">medecin</span><span class="reg">médecin</span> pour mon affaire.</p>
+                        			</div>
+                     			
+                     <div class="character_line">
+                        				
+                        <p class="role">Le <span class="orig">varlet</span><span class="reg">valet</span>.</p>
+                        				
+                        <p>Il y a <span class="orig">tousjours</span><span class="reg">toujours</span> à <span class="orig">reffaire</span><span class="reg">refaire</span></p>
+                        				<span class="pageNum">--- Aiir° ---</span>
+                        				
+                        <p>Comment est<span class="orig"> </span><span class="reg">-</span>il cousu trop large</p>
+                        				
+                        <p><span class="orig">Vrayment</span><span class="reg">Vraiment</span> il est de bonne marge</p>
+                        				
+                        <p><span class="numline">70</span>Et de belle impression.</p>
+                        			</div>
+                     			
+                     <div class="character_line">
+                        				
+                        <p class="role">Le <span class="orig">gouteux</span><span class="reg">goutteux</span></p>
+                        				
+                        <p>Tant tu me <span class="orig">faictz</span><span class="reg">fais</span> d’oppression</p>
+                        				
+                        <p>M’as<span class="orig"> </span><span class="reg">-</span>tu <span class="orig">faict</span><span class="reg">fait</span> chauffer <span class="orig">ung</span><span class="reg">un</span> bassin</p>
+                        				
+                        <p><span class="orig">Ouy</span><span class="reg">Oui</span> dea et de <span class="orig">medecin</span><span class="reg">médecin</span></p>
+                        				
+                        <p>Autant <span class="orig">entent</span><span class="reg">entends</span> l’une comme l’autre</p>
+                        				
+                        <p><span class="numline">75</span>Si j’<span class="orig">estois</span><span class="reg">étais</span> sain tu <span class="orig">yrois</span><span class="reg">irais</span> au peaultre<span class="note-trigger" data-id="note-7">7</span></p>
+                        				
+                        <p><span class="orig">Scaurois </span><span class="reg">Saurais-</span>tu barbier <span class="orig">attrapper</span><span class="reg">attraper</span></p>
+                        				
+                        <p>Autant <span class="orig">gaignerois</span><span class="reg">gagneais</span> à frapper</p>
+                        				
+                        <p>Ma <span class="orig">teste</span><span class="reg">tête</span> contre la muraille.</p>
+                        			</div>
+                     			
+                     <div class="character_line">
+                        				
+                        <p class="role">Le <span class="orig">varlet</span><span class="reg">valet</span>.</p>
+                        				
+                        <p>Il m’a <span class="orig">couste</span><span class="reg">coûté</span> sept <span class="orig">solz</span><span class="reg">sols</span> et maille</p>
+                        				
+                        <p><span class="numline">80</span>Car j’ai bailli <span class="orig">demy</span><span class="reg">demi</span>
+                           					<span class="orig">trezain</span><span class="reg">treizain</span></p>
+                        				
+                        <p>Deux <span class="orig">solz</span><span class="reg">sols</span> et trois puis <span class="orig">ung</span><span class="reg">un</span>
+                           					<span class="orig">unzain</span><span class="reg">onzain</span></p>
+                        				
+                        <p>Autant le convint <span class="orig">achapter</span><span class="reg">acheter</span></p>
+                        				
+                        <p>Attendez je m’en <span class="orig">vois</span><span class="reg">vais</span>
+                           					<span class="orig">getter</span><span class="reg">jeter</span></p>
+                        				
+                        <p><span class="orig">Ung</span><span class="reg">Un</span> et deux et trois&nbsp;: ce sont quatre</p>
+                        				
+                        <p><span class="numline">85</span>Et puis il nous <span class="orig">fault</span><span class="reg">faut</span>
+                           					<span class="orig">rabatre</span><span class="reg">rabattre</span></p>
+                        				
+                        <p>Justement toute la <span class="orig">moytie</span><span class="reg">moitié</span></p>
+                        				
+                        <p>C’est le compte&nbsp;: sans l’<span class="orig">amoytie</span><span class="reg">amitié</span></p>
+                        				
+                        <p>Je ne l’eusse eu pour le <span class="orig">pris</span><span class="reg">prix</span>.</p>
+                        			</div>
+                     			
+                     <div class="character_line">
+                        				
+                        <p class="role">Le <span class="orig">gouteux</span><span class="reg">goutteux</span>.</p>
+                        				
+                        <p>C’est bien à propos <span class="orig">ilz</span><span class="reg">ils</span> sont <span class="orig">prins</span><span class="reg">pris</span></p>
+                        				
+                        <p><span class="numline">90</span>Dieu me doint<span class="note-trigger" data-id="note-8">8</span> avoir patience.</p>
+                        			</div>
+                     			
+                     <div class="character_line">
+                        				
+                        <p class="role">Le <span class="orig">varlet</span><span class="reg">valet</span>.</p>
+                        				
+                        <p>Il a du livre en la science</p>
+                        				
+                        <p>À qui bien la <span class="orig">scauroit</span><span class="reg">saurait</span>
+                           					<span class="orig">gouster</span><span class="reg">goûter</span></p>
+                        				
+                        <p>Or pensez <span class="orig">maistre</span><span class="reg">maître</span>
+                           					<span class="orig">degouster</span><span class="reg">d’écouter</span></p>
+                        				
+                        <p>Et vous <span class="orig">voirrez</span><span class="reg">verrez</span>
+                           					<span class="orig">icy</span><span class="reg">ici</span> comment</p>
+                        				
+                        <p><span class="numline">95</span>Gargantua <span class="orig">faict</span><span class="reg">fait</span> argument</p>
+                        				
+                        <p>Lequel <span class="orig">estoit</span><span class="reg">était</span> bonum quercus<span class="note-trigger" data-id="note-9">9</span></p>
+                        				
+                        <p><span class="orig">Ung</span><span class="reg">Un</span> beduault<span class="note-trigger" data-id="note-10">10</span> à quinze <span class="orig">culz</span><span class="reg">culs</span></p>
+                        				
+                        <p>Or si pour <span class="orig">ung</span><span class="reg">un</span>
+                           					<span class="orig">apoticaire</span><span class="reg">apothicaire</span></p>
+                        				
+                        <p><span class="orig">Luy</span><span class="reg">Lui</span>
+                           					<span class="orig">estoit</span><span class="reg">était</span>
+                           					<span class="orig">baille</span><span class="reg">baillé</span>
+                           					<span class="orig">ung</span><span class="reg">un</span>
+                           					<span class="orig">clistoire</span><span class="reg">clystère</span></p>
+                        				
+                        <p><span class="numline">100</span>Queritur<span class="note-trigger" data-id="note-11">11</span> convient et par où</p>
+                        				
+                        <p>Par quelque <span class="orig">pertuys</span><span class="reg">pertuis</span> ou quel trou</p>
+                        				
+                        <p>Que diriez<span class="orig"> </span><span class="reg">-</span>vous sur ce <span class="orig">passaige</span><span class="reg">passage</span>.</p>
+                        			</div>
+                     			
+                     <div class="character_line">
+                        				
+                        <p class="role">Le <span class="orig">gouteux</span><span class="reg">goutteux</span>.</p>
+                        				
+                        <p>Tu <span class="orig">monstres</span><span class="reg">montres</span> que tu n’es pas <span class="orig">saige</span><span class="reg">sage</span></p>
+                        				
+                        <p>Ton livre et <span class="orig">toy</span><span class="reg">toi</span> n’<span class="orig">est</span><span class="reg">êt’</span> que <span class="orig">follïe</span><span class="reg">folie</span></p>
+                        				
+                        <p><span class="numline">105</span>Il est plus que fol qui <span class="orig">follye</span><span class="reg">folie</span><span class="note-trigger" data-id="note-12">12</span></p>
+                        				
+                        <p>Avec <span class="orig">toy</span><span class="reg">toi</span> pour bien <span class="orig">conquerir</span><span class="reg">conquérir</span></p>
+                        				
+                        <p>Fuis<span class="orig"> toy</span><span class="reg">-toi</span> d’<span class="orig">icy</span><span class="reg">ici</span> et va <span class="orig">querir</span><span class="reg">quérir</span></p>
+                        				
+                        <p><span class="orig">Ung</span><span class="reg">Un</span>
+                           					<span class="orig">medecin</span><span class="reg">médecin</span>
+                           					<span class="orig">entens </span><span class="reg">entends-</span>tu bien.</p>
+                        			</div>
+                     			<span class="pageNum">--- Aiiv° ---</span>
+                     			
+                     <div class="character_line">
+                        				
+                        <p class="role">Le <span class="orig">varlet</span><span class="reg">valet</span>.</p>
+                        				
+                        <p>Qu’<span class="orig">esse</span><span class="reg">est-ce</span> qu’il <span class="orig">dict</span><span class="reg">dit</span> qui en <span class="orig">scait</span><span class="reg">sait</span> rien</p>
+                        				
+                        <p><span class="numline">110</span>Par de<span class="note-trigger" data-id="note-13">13</span> à ce que je<span class="note-trigger" data-id="note-14">14</span> puis <span class="orig">cognoistre</span><span class="reg">connaître</span></p>
+                        				
+                        <p>Je <span class="orig">croy</span><span class="reg">crois</span> bien que ce soit le <span class="orig">prestre</span><span class="reg">prêtre</span></p>
+                        				
+                        <p>Qu’il demande à <span class="orig">vostre</span><span class="reg">votre</span>
+                           					<span class="orig">advis</span><span class="reg">avis</span></p>
+                        				
+                        <p>Ha j’<span class="orig">entens</span><span class="reg">entends</span> tout <span class="orig">vostre</span><span class="reg">votre</span> devis</p>
+                        				
+                        <p>Demandez<span class="orig"> </span><span class="reg">-</span>vous pas le <span class="orig">cure</span><span class="reg">curé</span>.</p>
+                        			</div>
+                     			
+                     <div class="character_line">
+                        				
+                        <p class="role">Le <span class="orig">gouteux</span><span class="reg">goutteux</span>.</p>
+                        				
+                        <p><span class="numline">115</span><span class="orig">Hee</span><span class="reg">Héé</span> dieu que je suis <span class="orig">escure</span><span class="reg">escuré</span><span class="note-trigger" data-id="note-15">15</span></p>
+                        				
+                        <p><span class="orig">Nenny</span><span class="reg">Nenni</span> non c’est l’<span class="orig">apoticaire</span><span class="reg">apothicaire</span></p>
+                        			</div>
+                     			
+                     <div class="character_line">
+                        				
+                        <p class="role">Le <span class="orig">varlet</span><span class="reg">valet</span>.</p>
+                        				
+                        <p>Or bien le <span class="orig">cure</span><span class="reg">curé</span> ou vicaire</p>
+                        				
+                        <p>Ce vous est <span class="orig">ung</span><span class="reg">un</span> quel <span class="orig">chappelain</span><span class="reg">chapelain</span></p>
+                        				
+                        <p>Vous <span class="orig">estes</span><span class="reg">êtes</span> en <span class="orig">maulvais</span><span class="reg">mauvais</span>
+                           					<span class="orig">pelin</span><span class="reg">pelain</span><span class="note-trigger" data-id="note-16">16</span></p>
+                        				
+                        <p><span class="numline">120</span>Pensez de <span class="orig">vostre</span><span class="reg">votre</span> conscience.</p>
+                        			</div>
+                     			
+                     <div class="character_line">
+                        				
+                        <p class="role">Le <span class="orig">gouteux</span><span class="reg">goutteux</span>.</p>
+                        				
+                        <p>Tu me fais perdre patience</p>
+                        				
+                        <p>Par tes <span class="orig">responces</span><span class="reg">réponses</span> et lardons.<span class="note-trigger" data-id="note-17">17</span></p>
+                        			</div>
+                     			
+                     <div class="character_line">
+                        				
+                        <p class="role">Le <span class="orig">varlet</span><span class="reg">valet</span>.</p>
+                        				
+                        <p><span class="orig">Ouy</span><span class="reg">Oui</span> dea il <span class="orig">ya</span><span class="reg">y a</span> pardons</p>
+                        				
+                        <p><span class="orig">Se</span><span class="reg">Si</span>
+                           					<span class="orig">estiez</span><span class="reg">étiez</span> confez à<span class="note-trigger" data-id="note-18">18</span>
+                           					<span class="orig">celuy</span><span class="reg">celui</span></p>
+                        				
+                        <p><span class="numline">125</span>Lequel a <span class="orig">chante</span><span class="reg">chanté</span> aujourd’hui</p>
+                        				
+                        <p>À <span class="orig">romme</span><span class="reg">Rome</span> sa <span class="orig">premiere</span><span class="reg">première</span> messe</p>
+                        				
+                        <p>Je le <span class="orig">voys</span><span class="reg">vais</span>
+                           					<span class="orig">querir</span><span class="reg">quérir</span>, et promesse</p>
+                        				
+                        <p>Vous fais qu’il viendra si le treuve<span class="note-trigger" data-id="note-19">19</span>&nbsp;:</p>
+                        			</div>
+                     			
+                     <div class="character_line">
+                        				
+                        <p class="role">Le <span class="orig">gouteux</span><span class="reg">goutteux</span>.</p>
+                        				
+                        <p><span class="orig">Voys</span><span class="reg">Vois</span> en <span class="orig">cy</span><span class="reg">ci</span> une toute <span class="orig">neufve</span><span class="reg">neuve</span><span class="note-trigger" data-id="note-20">20</span></p>
+                        				
+                        <p><span class="numline">130</span>Va t’en que bon <span class="orig">gre</span><span class="reg">gré</span> en <span class="orig">ayt</span><span class="reg">ait</span> bieu<span class="note-trigger" data-id="note-21">21</span>.</p>
+                        			</div>
+                     			
+                     <div class="character_line">
+                        				
+                        <p class="role">Le <span class="orig">varlet</span><span class="reg">valet</span>.</p>
+                        				
+                        <p>Trouver me <span class="orig">fault</span><span class="reg">faut</span> en quelque lieu</p>
+                        				
+                        <p>
+                           					<span class="orig">Ung</span><span class="reg">Un</span>
+                           					<span class="orig">chappellain</span><span class="reg">chapelain</span>
+                           					<span class="orig">soubdainement</span><span class="reg">soudainement</span>
+                           				</p>
+                        				
+                        <p>Si <span class="orig">faictes</span><span class="reg">faites</span> quelque testament</p>
+                        				
+                        <p>N’oubliez pas ce <span class="orig">qu’il</span><span class="reg">qui</span> m’est <span class="orig">deu</span><span class="reg">dû</span>.</p>
+                        			</div>
+                     			
+                     <div class="character_line">
+                        				
+                        <p class="role">Le <span class="orig">gouteux</span><span class="reg">goutteux</span>.</p>
+                        				
+                        <p><span class="numline">135</span>Si <span class="orig">maistre</span><span class="reg">maître</span>
+                           					<span class="orig">jehan</span><span class="reg">Jean</span>
+                           					<span class="orig">babault</span><span class="reg">Babault</span> m’<span class="orig">eust</span><span class="reg">eût</span>
+                           					<span class="orig">veu</span><span class="reg">vu</span></p>
+                        				
+                        <p>Il me <span class="orig">pourroit</span><span class="reg">pourrait</span> tout sain <span class="orig">guarir</span><span class="reg">guérir</span></p>
+                        				
+                        <p>Et de ma jambe <span class="orig">oster</span><span class="reg">ôter</span> le feu</p>
+                        				
+                        <p>Je te supplie va le <span class="orig">querir</span><span class="reg">quérir</span></p>
+                        				
+                        <p><span class="orig">He</span><span class="reg">Hé</span>
+                           					<span class="orig">dieu</span><span class="reg">Dieu</span> me <span class="orig">vueille</span><span class="reg">veuille</span> secourir.</p>
+                        				
+                        <p><span class="numline">140</span>Je <span class="orig">croy</span><span class="reg">crois</span> qu’il m’a bien entendu.</p>
+                        			</div>
+                     			
+                     <div class="character_line">
+                        				
+                        <p class="role">Le <span class="orig">varlet</span><span class="reg">valet</span>.</p>
+                        				
+                        <p><span class="orig">Parmy</span><span class="reg">Parmi</span> le col je <span class="orig">soys</span><span class="reg">sois</span> pendu</p>
+                        				
+                        <p><span class="orig">Se</span><span class="reg">Si</span> je <span class="orig">scay</span><span class="reg">sais</span> pas où ce <span class="orig">peult</span><span class="reg">peut</span>
+                           					<span class="orig">estre</span><span class="reg">être</span></p>
+                        				
+                        <p>Que je <span class="orig">rencontreray</span><span class="reg">rencontrerai</span>
+                           					<span class="orig">ung</span><span class="reg">un</span>
+                           					<span class="orig">prebstre</span><span class="reg">prêtre</span></p>
+                        				
+                        <p>Lequel mon <span class="orig">maistre</span><span class="reg">maître</span> ainsi demande</p>
+                        				
+                        <p><span class="numline">145</span>Faire convient ce qu’il commande</p>
+                        				<span class="pageNum">--- Aiiir° ---</span>
+                        				
+                        <p><span class="orig">Je y</span><span class="reg">J'y</span>
+                           					<span class="orig">voys</span><span class="reg">vais</span> chercher tout à <span class="orig">ceste</span><span class="reg">cette</span> heure.</p>
+                        			</div>
+                     			
+                     <div class="character_line">
+                        				
+                        <p class="role">Le chaussetier.</p>
+                        				
+                        <p><span class="orig">Se</span><span class="reg">Si</span> ce drap <span class="orig">icy</span><span class="reg">ici</span> me demeure</p>
+                        				
+                        <p>J’en <span class="orig">feray</span><span class="reg">ferai</span> des chausses pour <span class="orig">moy</span><span class="reg">moi</span></p>
+                        				
+                        <p>Plus ne vient <span class="orig">marchant</span><span class="reg">marchand</span> à <span class="orig">ceste</span><span class="reg">cette</span> heure</p>
+                        				
+                        <p><span class="numline">150</span>Car ce drap <span class="orig">icy</span><span class="reg">ici</span> me demeure</p>
+                        				
+                        <p>Je prie <span class="orig">dieu</span><span class="reg">Dieu</span> qu’il me sequeure<span class="note-trigger" data-id="note-22">22</span></p>
+                        				
+                        <p>Je l’<span class="orig">acheptay</span><span class="reg">achetai</span> à la <span class="orig">guibray</span><span class="reg">Guibray</span><span class="note-trigger" data-id="note-23">23</span></p>
+                        				
+                        <p>Si ce drap <span class="orig">icy</span><span class="reg">ici</span> me demeure</p>
+                        				
+                        <p>J’en <span class="orig">feray</span><span class="reg">ferai</span> des chausses pour <span class="orig">moy</span><span class="reg">moi</span>.</p>
+                        			</div>
+                     			
+                     <div class="character_line">
+                        				
+                        <p class="role">Le <span class="orig">varlet</span><span class="reg">valet</span>.</p>
+                        				
+                        <p><span class="numline">155</span><span class="orig">Hau</span><span class="reg">Ho</span> le chaussetier <span class="orig">dictes </span><span class="reg">dites-</span>moi</p>
+                        				
+                        <p>Si m’enseignerez le vicaire</p>
+                        				
+                        <p>Où demeure le <span class="orig">presbitaire</span><span class="reg">presbytère</span><span class="note-trigger" data-id="note-24">24</span></p>
+                        				
+                        <p>Que <span class="orig">disje</span><span class="reg">dis-je</span> où c’est que <span class="orig">peult</span><span class="reg">peut</span>
+                           					<span class="orig">estre</span><span class="reg">être</span></p>
+                        				
+                        <p><span class="orig">Ung</span><span class="reg">Un</span> bon <span class="orig">chappelain</span><span class="reg">chapelain</span> pour mon <span class="orig">maistre</span><span class="reg">maître</span></p>
+                        				
+                        <p><span class="numline">160</span>Qu’il lui <span class="orig">pleust</span><span class="reg">plût</span> donner <span class="orig">reconfort</span><span class="reg">réconfort</span>.</p>
+                        			</div>
+                     			
+                     <div class="character_line">
+                        				
+                        <p class="role">Le chaussetier.</p>
+                        				
+                        <p><span class="orig">Voyla</span><span class="reg">Voilà</span> bon drap, <span class="orig">ung</span><span class="reg">un</span> morquin<span class="note-trigger" data-id="note-25">25</span> fort</p>
+                        				
+                        <p>De la <span class="orig">tainture</span><span class="reg">teinture</span> de Paris</p>
+                        			</div>
+                     			
+                     <div class="character_line">
+                        				
+                        <p class="role">Le <span class="orig">varlet</span><span class="reg">valet</span>.</p>
+                        				
+                        <p>Il dit <span class="orig">vray</span><span class="reg">vrai</span> il n’y a pas ris</p>
+                        				
+                        <p>Sa robe est de la couleur.</p>
+                        			</div>
+                     			
+                     <div class="character_line">
+                        				
+                        <p class="role">Le chaussetier.</p>
+                        				
+                        <p><span class="numline">165</span>J’en <span class="orig">ay</span><span class="reg">ai</span>
+                           					<span class="orig">encores</span><span class="reg">encore</span> de meilleur </p>
+                        				
+                        <p>Qui n’est point gros <span class="orig">ne</span><span class="reg">ni</span> trop <span class="orig">presse</span><span class="reg">pressé</span></p>
+                        			</div>
+                     			
+                     <div class="character_line">
+                        				
+                        <p class="role">Le <span class="orig">varlet</span><span class="reg">valet</span>.</p>
+                        				
+                        <p>Il demande <span class="orig">estre</span><span class="reg">être</span>
+                           					<span class="orig">confesse</span><span class="reg">confessé</span></p>
+                        				
+                        <p>Et ne <span class="orig">peult</span><span class="reg">peut</span> venir à l’<span class="orig">eglise</span><span class="reg">église</span>.</p>
+                        			</div>
+                     			
+                     <div class="character_line">
+                        				
+                        <p class="role">Le chaussetier.</p>
+                        				
+                        <p>Regardez quelle marchandise</p>
+                        				
+                        <p><span class="numline">170</span>C’est <span class="orig">ung</span><span class="reg">un</span> fin drap comme satin.</p>
+                        			</div>
+                     			
+                     <div class="character_line">
+                        				
+                        <p class="role">Le <span class="orig">varlet</span><span class="reg">valet</span>.</p>
+                        				
+                        <p>Dea s’il n’<span class="orig">eust</span><span class="reg">eût</span>
+                           					<span class="orig">chante</span><span class="reg">chanté</span> si matin</p>
+                        				
+                        <p>Je <span class="orig">luy</span><span class="reg">lui</span> eusse <span class="orig">faict</span><span class="reg">fait</span> avoir messe.</p>
+                        			</div>
+                     			
+                     <div class="character_line">
+                        				
+                        <p class="role">Le chaussetier. </p>
+                        				
+                        <p>Vous <span class="orig">estes</span><span class="reg">êtes</span> homme de promesse</p>
+                        				
+                        <p>Mais je <span class="orig">seray</span><span class="reg">serai</span>
+                           					<span class="orig">paye</span><span class="reg">payé</span>
+                           					<span class="orig">content</span><span class="reg">comptant</span>.</p>
+                        			</div>
+                     			
+                     <div class="character_line">
+                        				
+                        <p class="role">Le <span class="orig">varlet</span><span class="reg">valet</span>.</p>
+                        				
+                        <p><span class="numline">175</span>Sa douleur le va surmontant</p>
+                        				
+                        <p><span class="orig">Empire</span><span class="reg">Empiré’</span>
+                           					<span class="orig">luy</span><span class="reg">lui</span> est <span class="orig">aujourd’huy</span><span class="reg">aujourd’hui</span></p>
+                        				
+                        <p>Il <span class="orig">fault</span><span class="reg">faut</span> que <span class="orig">quelc</span><span class="reg">quelqu</span>’<span class="orig">ung</span><span class="reg">un</span> vienne à <span class="orig">luy</span><span class="reg">lui</span></p>
+                        				
+                        <p><span class="orig">Puis qu</span><span class="reg">Puisqu</span>’il <span class="orig">veult</span><span class="reg">veut</span>
+                           					<span class="orig">estre</span><span class="reg">être</span>
+                           					<span class="orig">confesse</span><span class="reg">confessé</span>.</p>
+                        			</div>
+                     			
+                     <div class="character_line">
+                        				
+                        <p class="role">Le chaussetier. </p>
+                        				
+                        <p><span class="orig">Dictes </span><span class="reg">Dites-</span>vous qu’il est trop <span class="orig">presse</span><span class="reg">confessé</span></p>
+                        				
+                        <p><span class="numline">180</span>Voyez qu’il a la <span class="orig">lese</span><span class="reg">lèse</span> grande<span class="note-trigger" data-id="note-26">26</span>.</p>
+                        			</div>
+                     			<span class="pageNum">--- Aiiiv° ---</span>
+                     			
+                     <div class="character_line">
+                        				
+                        <p class="role">Le <span class="orig">varlet</span><span class="reg">valet</span>.</p>
+                        				
+                        <p>C’est <span class="orig">ung</span><span class="reg">un</span>
+                           					<span class="orig">prestre</span><span class="reg">prêtre</span> que je demande.</p>
+                        			</div>
+                     			
+                     <div class="character_line">
+                        				
+                        <p class="role">Le chaussetier. </p>
+                        				
+                        <p>Je le vous dis je le vous mande</p>
+                        				
+                        <p>Quarante <span class="orig">solz</span><span class="reg">sols</span> tout à <span class="orig">ung</span><span class="reg">un</span> mot.</p>
+                        			</div>
+                     			
+                     <div class="character_line">
+                        				
+                        <p class="role">Le <span class="orig">varlet</span><span class="reg">valet</span>.</p>
+                        				
+                        <p>Par de<span class="note-trigger" data-id="note-27">27</span> de ce suis bien marmot<span class="note-trigger" data-id="note-28">28</span></p>
+                        				
+                        <p><span class="numline">185</span>Il n’entend pas ce que je <span class="orig">dy</span><span class="reg">dis</span>.</p>
+                        			</div>
+                     			
+                     <div class="character_line">
+                        				
+                        <p class="role">Le chaussetier. </p>
+                        				
+                        <p><span class="orig">Quant</span><span class="reg">Quand</span> vous les aurez <span class="orig">samedy</span><span class="reg">samedi</span></p>
+                        				
+                        <p>Mais vous <span class="orig">payerez</span><span class="reg">pay’rez</span> ou pinte ou pot.</p>
+                        			</div>
+                     			
+                     <div class="character_line">
+                        				
+                        <p class="role">Le <span class="orig">varlet</span><span class="reg">valet</span>.</p>
+                        				
+                        <p>Qui c’est mon <span class="orig">maistre</span><span class="reg">maître</span>
+                           					<span class="orig">philipot</span><span class="reg">Philipot</span></p>
+                        				
+                        <p>Comme <span class="orig">moy</span><span class="reg">moi</span>&nbsp;: adieu <span class="orig">teste</span><span class="reg">tête</span> dure. </p>
+                        			</div>
+                     			
+                     <div class="character_line">
+                        				
+                        <p class="role">Le chaussetier. </p>
+                        				
+                        <p><span class="numline">190</span>Il vous en <span class="orig">fauldroit</span><span class="reg">faudrait</span> trois quartiers</p>
+                        				
+                        <p><span class="orig">Aultrement</span><span class="reg">Autrement</span> vous <span class="orig">tiendroyent</span><span class="reg">tiendraient</span> trop gourd.</p>
+                        			</div>
+                     			
+                     <div class="character_line">
+                        				
+                        <p class="role">Le <span class="orig">varlet</span><span class="reg">valet</span>.</p>
+                        				
+                        <p>Mon serment je <span class="orig">croy</span><span class="reg">crois</span> qu’il est sourd</p>
+                        				
+                        <p>Comme moi adieu <span class="orig">teste</span><span class="reg">tête</span> dure.</p>
+                        			</div>
+                     			
+                     <div class="character_line">
+                        				
+                        <p class="role">Le chaussetier. </p>
+                        				
+                        <p>Prendre <span class="orig">fault</span><span class="reg">faut</span> premier la mesure</p>
+                        				
+                        <p><span class="numline">195</span>Qu’à <span class="orig">besongner</span><span class="reg">besogner</span> nous <span class="orig">esbatons</span><span class="reg">ébattons</span>.</p>
+                        			</div>
+                     			
+                     <div class="character_line">
+                        				
+                        <p class="role">Le <span class="orig">varlet</span><span class="reg">valet</span>.</p>
+                        				
+                        <p>Comment tendez<span class="orig"> </span><span class="reg">-</span>vous <span class="orig">ung</span><span class="reg">un</span>
+                           					<span class="orig">baston</span><span class="reg">bâton</span></p>
+                        				
+                        <p>Sur <span class="orig">moy</span><span class="reg">moi</span> pour demander <span class="orig">ung</span><span class="reg">un</span>
+                           					<span class="orig">prebstre</span><span class="reg">prêtre</span></p>
+                        				
+                        <p>Je m’en <span class="orig">vois</span><span class="reg">vais</span> le dire à mon <span class="orig">maistre</span><span class="reg">maître</span></p>
+                        				
+                        <p>Cela <span class="orig">debvez</span><span class="reg">devez</span> faire à <span class="orig">ung</span><span class="reg">un</span>
+                           					<span class="orig">paige</span><span class="reg">page</span>.</p>
+                        			</div>
+                     			
+                     <div class="character_line">
+                        				
+                        <p class="role">Le chaussetier. </p>
+                        				
+                        <p><span class="numline">200</span>Ce n’est donc pas pour <span class="orig">vostre</span><span class="reg">votre</span>
+                           					<span class="orig">usaige</span><span class="reg">usage</span></p>
+                        				
+                        <p>Allons donc sa mesure prendre.</p>
+                        			</div>
+                     			
+                     <div class="character_line">
+                        				
+                        <p class="role">Le <span class="orig">gouteux</span><span class="reg">goutteux</span>.</p>
+                        				
+                        <p><span class="orig">Helas</span><span class="reg">Hélas</span> j’<span class="orig">ay</span><span class="reg">ai</span> beau <span class="orig">icy</span><span class="reg">ici</span> attendre</p>
+                        				
+                        <p>Pinsonnet ou l’<span class="orig">apoticaire</span><span class="reg">apothicaire</span></p>
+                        				
+                        <p>Mon <span class="orig">varlet</span><span class="reg">valet</span> ne me <span class="orig">peult</span><span class="reg">peut</span> entendre</p>
+                        				
+                        <p><span class="numline">205</span><span class="orig">Helas</span><span class="reg">Hélas</span> j’<span class="orig">ay</span><span class="reg">ai</span> beau ici attendre</p>
+                        				
+                        <p>Que la <span class="orig">foyre</span><span class="reg">foire</span> le puisse prendre</p>
+                        				
+                        <p>Tout <span class="orig">royde</span><span class="reg">raide</span> mort s’il est plus <span class="orig">guere</span><span class="reg">guère</span></p>
+                        				
+                        <p><span class="orig">Helas</span><span class="reg">Hélas</span> j’ai beau <span class="orig">icy</span><span class="reg">ici</span> attendre</p>
+                        				
+                        <p>Pinsonnet ou l’<span class="orig">apoticaire</span><span class="reg">apothicaire</span></p>
+                        			</div>
+                     			
+                     <div class="character_line">
+                        				
+                        <p class="role">Le <span class="orig">varlet</span><span class="reg">valet</span>.</p>
+                        				
+                        <p><span class="numline">210</span>En <span class="orig">luy</span><span class="reg">lui</span> demandant <span class="orig">ung</span><span class="reg">un</span> vicaire</p>
+                        				
+                        <p>Qui vint mon <span class="orig">maistre</span><span class="reg">maître</span> confesser</p>
+                        				
+                        <p>Voyez comment<span class="note-trigger" data-id="note-29">29</span> il me <span class="orig">veult</span><span class="reg">veut</span> fesser</p>
+                        				
+                        <p>Je m’en <span class="orig">plaindray</span><span class="reg">plaindrai</span> à la justice.</p>
+                        			</div>
+                     			<span class="pageNum">--- A4r° ---</span>
+                     			
+                     <div class="character_line">
+                        				
+                        <p class="role">Le chaussetier. </p>
+                        				
+                        <p>Si la chausse n’est bien <span class="orig">faicte</span><span class="reg">faite</span></p>
+                        				
+                        <p><span class="numline">215</span>J’en <span class="orig">attendray</span><span class="reg">attendrai</span> le reproche</p>
+                        				
+                        <p>Marche devant.</p>
+                        			</div>
+                     			
+                     <div class="character_line">
+                        				
+                        <p class="role">Le <span class="orig">varlet</span><span class="reg">valet</span>.</p>
+                        				
+                        <p class="partF">Dea ne me touche, </p>
+                        				
+                        <p><span class="orig">Voicy</span><span class="reg">Voici</span>
+                           					<span class="orig">ung</span><span class="reg">un</span> sourd hors de raison.</p>
+                        			</div>
+                     			
+                     <div class="character_line">
+                        				
+                        <p class="role">Le chaussetier.</p>
+                        				
+                        <p><span class="orig">Bevrons </span><span class="reg">Boirons-</span>nous point à la maison,</p>
+                        				
+                        <p>Ouy&nbsp;: <span class="orig">puis que</span><span class="reg">puisque</span> c’est pour le <span class="orig">maistre</span><span class="reg">maître</span>.</p>
+                        			</div>
+                     			
+                     <div class="character_line">
+                        				
+                        <p class="role">Le <span class="orig">varlet</span><span class="reg">valet</span>.</p>
+                        				
+                        <p><span class="numline">220</span><span class="orig">Cite</span><span class="reg">Cité</span> serez à <span class="orig">comparoistre</span><span class="reg">comparaître</span></p>
+                        				
+                        <p>À ma <span class="orig">requeste</span><span class="reg">requête</span> en jugement</p>
+                        				
+                        <p>Demain <span class="orig">auray</span><span class="reg">aurai</span> par mon serment</p>
+                        				
+                        <p><span class="orig">Trefvez</span><span class="reg">Trêves</span> de vous et <span class="orig">asseurance</span><span class="reg">assurance</span>.</p>
+                        			</div>
+                     			
+                     <div class="character_line">
+                        				
+                        <p class="role">Le chaussetier. </p>
+                        				
+                        <p>Montrez<span class="orig"> moy</span><span class="reg">-moi</span>
+                           					<span class="orig">tost</span><span class="reg">tôt</span> la demeurance<span class="note-trigger" data-id="note-30">30</span></p>
+                        				
+                        <p><span class="numline">225</span>Car j’ai <span class="orig">haste</span><span class="reg">hâte</span> de <span class="orig">besongner</span><span class="reg">besogner</span>.</p>
+                        			</div>
+                     			
+                     <div class="character_line">
+                        				
+                        <p class="role">Le <span class="orig">varlet</span><span class="reg">valet</span>.</p>
+                        				
+                        <p>Ha je vous <span class="orig">feray</span><span class="reg">ferai</span> empoigner</p>
+                        				
+                        <p>Car vous me <span class="orig">suyvez</span><span class="reg">suivez</span> de trop court</p>
+                        				
+                        <p>Mon <span class="orig">maistre</span><span class="reg">maître</span>
+                           					<span class="orig">hau</span><span class="reg">ho</span>, <span class="orig">voicy</span><span class="reg">voici</span>
+                           					<span class="orig">ung</span><span class="reg">un</span>
+                           					<span class="orig">sourt</span><span class="reg">sourd</span></p>
+                        				
+                        <p>Qui me <span class="orig">veult</span><span class="reg">veut</span> battre et faire <span class="orig">ennuy</span><span class="reg">ennui</span>&nbsp;:</p>
+                        				
+                        <p><span class="numline">230</span>Et n’<span class="orig">ay</span><span class="reg">ai</span> onc <span class="orig">sceu</span><span class="reg">su</span>
+                           					<span class="orig">scavoir</span><span class="reg">savoir</span> de <span class="orig">luy</span><span class="reg">lui</span>,</p>
+                        				
+                        <p>Où est l’homme que demandez.</p>
+                        			</div>
+                     			
+                     <div class="character_line">
+                        				
+                        <p class="role">Le <span class="orig">gouteux</span><span class="reg">goutteux</span>.</p>
+                        				
+                        <p>Au diable soyez <span class="orig">commandez</span><span class="reg">commandés</span></p>
+                        				
+                        <p>Tant vous me <span class="orig">faictes</span><span class="reg">faites</span> de <span class="orig">laydure</span><span class="reg">laidure</span><span class="note-trigger" data-id="note-31">31</span>.</p>
+                        			</div>
+                     			
+                     <div class="character_line">
+                        				
+                        <p class="role">Le chaussetier.</p>
+                        				
+                        <p>Prendre <span class="orig">fauldroit</span><span class="reg">faudrait</span>
+                           					<span class="orig">vostre</span><span class="reg">votre</span> mesure</p>
+                        				
+                        <p><span class="numline">235</span><span class="orig">Ca</span><span class="reg">Çà</span> la jambe, <span class="orig">bon soir</span><span class="reg">bonsoir</span> mon <span class="orig">maistre</span><span class="reg">maître</span>.</p>
+                        			</div>
+                     			
+                     <div class="character_line">
+                        				
+                        <p class="role">Le <span class="orig">gouteux</span><span class="reg">goutteux</span>.</p>
+                        				
+                        <p>Tu me <span class="orig">faictz</span><span class="reg">fais</span> bien <span class="orig">besler</span><span class="reg">bêler</span> et <span class="orig">paistre</span><span class="reg">paître</span></p>
+                        				
+                        <p>Que <span class="orig">mauldit</span><span class="reg">maudit</span> soit le coquin.</p>
+                        			</div>
+                     			
+                     <div class="character_line">
+                        				
+                        <p class="role">Le chaussetier.</p>
+                        				
+                        <p><span class="orig">Voicy</span><span class="reg">Voici</span> la <span class="orig">piece</span><span class="reg">pièce</span> de morquin</p>
+                        				
+                        <p><span class="orig">Dequoy</span><span class="reg">De quoi</span> bien je le vous <span class="orig">feray</span><span class="reg">ferai</span></p>
+                        				
+                        <p><span class="numline">240</span>Mais monsieur je vous <span class="orig">diray</span><span class="reg">dirai</span>,</p>
+                        				
+                        <p>Votre <span class="orig">varlet</span><span class="reg">valet</span> ne m’<span class="orig">entent</span><span class="reg">entend</span> pas.</p>
+                        			</div>
+                     			
+                     <div class="character_line">
+                        				
+                        <p class="role">Le <span class="orig">gouteux</span><span class="reg">goutteux</span>.</p>
+                        				
+                        <p>Bien <span class="orig">voy</span><span class="reg">vois</span> que suis à mon <span class="orig">trespas</span><span class="reg">trépas</span></p>
+                        				
+                        <p>Ce n’est pas ce que je demande.</p>
+                        			</div>
+                     			
+                     <div class="character_line">
+                        				
+                        <p class="role">Le chaussetier.</p>
+                        				
+                        <p>Une chausse <span class="orig">doibt</span><span class="reg">doit</span>
+                           					<span class="orig">estre</span><span class="reg">être</span> grande</p>
+                        				
+                        <p><span class="numline">245</span>Pour y entrer plus à son <span class="orig">ayse</span><span class="reg">aise</span>,</p>
+                        				
+                        <p><span class="orig">Ca</span><span class="reg">Çà</span> la jambe ne vous <span class="orig">desplayse</span><span class="reg">déplaise</span></p>
+                        				
+                        <p>Elles seront <span class="orig">prestes</span><span class="reg">prêtes</span> matin.</p>
+                        			</div>
+                     			<span class="pageNum">--- A4v° ---</span>
+                     			
+                     <div class="character_line">
+                        				
+                        <p class="role">Le <span class="orig">gouteux</span><span class="reg">goutteux</span>.</p>
+                        				
+                        <p>À l’<span class="orig">ayde</span><span class="reg">aide</span> larron chien <span class="orig">mastin</span><span class="reg">mâtin</span></p>
+                        				
+                        <p>Tu m’as bien <span class="orig">acheve</span><span class="reg">achevé</span> de paindre<span class="note-trigger" data-id="note-32">32</span>.</p>
+                        			</div>
+                     			
+                     <div class="character_line">
+                        				
+                        <p class="role">Le chaussetier.</p>
+                        				
+                        <p><span class="numline">250</span>Le drap monseigneur je l’<span class="orig">ay</span><span class="reg">ai</span>
+                           					<span class="orig">faict</span><span class="reg">fait</span>
+                           					<span class="orig">taindre</span><span class="reg">teindre</span></p>
+                        				
+                        <p><span class="orig">Pour perrin</span><span class="reg">Purpurin</span> sans <span class="orig">faulte</span><span class="reg">faute</span> nulle.</p>
+                        			</div>
+                     			
+                     <div class="character_line">
+                        				
+                        <p class="role">Le <span class="orig">gouteux</span><span class="reg">goutteux</span>.</p>
+                        				
+                        <p><span class="orig">Helas</span><span class="reg">Hélas</span> j’avoy <span class="orig">icy</span><span class="reg">ici</span> la <span class="orig">mulle</span><span class="reg">mule</span></p>
+                        				
+                        <p>Que ce larron m’a faict <span class="orig">seigner</span><span class="reg">saigner</span>.</p>
+                        			</div>
+                     			
+                     <div class="character_line">
+                        				
+                        <p class="role">Le <span class="orig">varlet</span><span class="reg">valet</span>.</p>
+                        				
+                        <p>Il ne m’a voulu enseigner</p>
+                        				
+                        <p><span class="numline">255</span>La maison aussi le vicaire</p>
+                        				
+                        <p>Où demeure le <span class="orig">presbitaire</span><span class="reg">presbytère</span></p>
+                        				
+                        <p>Que vous demandez ainsi.</p>
+                        			</div>
+                     			
+                     <div class="character_line">
+                        				
+                        <p class="role">Le chaussetier. </p>
+                        				
+                        <p>Dea je <span class="orig">fourniray</span><span class="reg">fournirai</span> bien aussi</p>
+                        				
+                        <p>De <span class="orig">doubleure</span><span class="reg">doublure</span>&nbsp;: cela s’entend.</p>
+                        			</div>
+                     			
+                     <div class="character_line">
+                        				
+                        <p class="role">Le <span class="orig">varlet</span><span class="reg">valet</span>.</p>
+                        				
+                        <p><span class="numline">260</span>Ma <span class="orig">foy</span><span class="reg">foi</span> mon <span class="orig">maistre</span><span class="reg">maître</span> il <span class="orig">pretend</span><span class="reg">prétend</span>,</p>
+                        				
+                        <p>Tirer de vous je ne <span class="orig">scay</span><span class="reg">sais</span>
+                           					<span class="orig">quoy</span><span class="reg">quoi</span></p>
+                        				
+                        <p><span class="orig">Voyre</span><span class="reg">Voire</span>, et <span class="orig">ce</span><span class="reg">s’y</span>
+                           					<span class="orig">congnoist</span><span class="reg">connaît</span> autant&nbsp;:</p>
+                        				
+                        <p>En <span class="orig">medecine</span><span class="reg">médecine</span> comme <span class="orig">moy</span><span class="reg">moi</span>.</p>
+                        			</div>
+                     			
+                     <div class="character_line">
+                        				
+                        <p class="role">Le <span class="orig">gouteux</span><span class="reg">goutteux</span>.</p>
+                        				
+                        <p>Que j’ai <span class="orig">soulcy</span><span class="reg">souci</span> et <span class="orig">grant</span><span class="reg">grand</span>
+                           					<span class="orig">esmoy</span><span class="reg">émoi</span></p>
+                        				
+                        <p><span class="numline">265</span>Pour ses deux <span class="orig">lourdaulx</span><span class="reg">lourdauds</span> insciens<span class="note-trigger" data-id="note-33">33</span>&nbsp;:</p>
+                        				
+                        <p>Allez vous en hors de <span class="orig">ceans</span><span class="reg">céans</span></p>
+                        				
+                        <p>Que jamais je ne vous <span class="orig">revoye</span><span class="reg">revoie</span>.</p>
+                        			</div>
+                     			
+                     <div class="character_line">
+                        				
+                        <p class="role">Le chaussetier. </p>
+                        				
+                        <p>Je <span class="orig">borderay</span><span class="reg">borderai</span>
+                           					<span class="orig">ung</span><span class="reg">un</span> peu la braye</p>
+                        				
+                        <p>Et la <span class="orig">decouperay</span><span class="reg">découperai</span> qui <span class="orig">vouldra</span><span class="reg">voudra</span>.</p>
+                        			</div>
+                     			
+                     <div class="character_line">
+                        				
+                        <p class="role">Le <span class="orig">varlet</span><span class="reg">valet</span>.</p>
+                        				
+                        <p><span class="numline">270</span>Par ma <span class="orig">foy</span><span class="reg">foi</span> vous n’en <span class="orig">bevrez</span><span class="reg">boirez</span>
+                           					<span class="orig">ja</span><span class="reg">jà</span>,</p>
+                        				
+                        <p><span class="orig">Puis que</span><span class="reg">Puisque</span> vous m’avez voulu battre.</p>
+                        			</div>
+                     			
+                     <div class="character_line">
+                        				
+                        <p class="role">Le <span class="orig">gouteux</span><span class="reg">goutteux</span>.</p>
+                        				
+                        <p>La <span class="orig">malle</span><span class="reg">male</span> mort vous puisse <span class="orig">abatre</span><span class="reg">abattre</span></p>
+                        				
+                        <p>Sans que <span class="orig">puissez</span><span class="reg">puissiez</span> avoir secours</p>
+                        				
+                        <p>Il n’est point de plus <span class="orig">maulvais</span><span class="reg">mauvais</span>
+                           					<span class="orig">sours</span><span class="reg">sourds</span></p>
+                        				
+                        <p><span class="numline">275</span>Que <span class="orig">ceulx</span><span class="reg">ceux</span> qui ne <span class="orig">veullent</span><span class="reg">veulent</span>
+                           					<span class="orig">ouyr</span><span class="reg">ouïr</span></p>
+                        				
+                        <p>Messeigneurs pour vous <span class="orig">resjouyr</span><span class="reg">réjouir</span>,</p>
+                        				
+                        <p>Oyons<span class="note-trigger" data-id="note-34">34</span> tous la <span class="orig">comedye</span><span class="reg">comédie</span>&nbsp;:</p>
+                        				
+                        <p><span class="orig">Supplyez</span><span class="reg">Suppléez</span> à la maladie.</p>
+                        			</div>
+                     			
+                     <p class="fin">FINIS.</p>
+                     		</div>
+                  <div class="notes-container">
+                     <div class="note-contenu editor" data-id="note-2">[2] mûre.</div>
+                     <div class="note-contenu editor" data-id="note-3">[3] banni, exilé.</div>
+                     <div class="note-contenu editor" data-id="note-4">[4] maigre.</div>
+                     <div class="note-contenu editor" data-id="note-5">[5] ni nuit, ni jour.</div>
+                     <div class="note-contenu editor" data-id="note-6">[6] de Briouze. La note de l’édition Tissier (1989)
+                        							pourrait éclaircir ce point&nbsp;: « Il s'agit vraisemblablement, comme l’a déjà
+                        signalé
+                        							Wiedenhofen (p. 59), de Briouze, jadis Braiosa, au Moyen Age importante baronnie
+                        de
+                        							Normandie, aujourd'hui chef-lieu de canton de l'Orne, entre Argentan et Domfront.
+                        Je
+                        							n'ai pas trouvé trace ailleurs de cette Nostre Dame de Briose hors le nom de
+                        «
+                        							Notre-Dame de Briouze », que prit à Briouze, au début du XIX<sup>e</sup> siècle, une communauté
+                        							de religieuses. « cp. Recueil des farces (1450-1550). Tome V, op.cit., note
+                        au vers 61
+                        							à la page 84.</div>
+                     <div class="note-contenu editor" data-id="note-7">[7] tu yrois&nbsp;: faire l’élision t(u) yrois. Au peaultre&nbsp;: au
+                        							diable.</div>
+                     <div class="note-contenu editor" data-id="note-8">[8] donne d’.</div>
+                     <div class="note-contenu editor" data-id="note-9">[9] bon chêne (en toute logique, quercus est féminin, on
+                        							devrait donc avoir bona quercus).</div>
+                     <div class="note-contenu editor" data-id="note-10">[10] blaireau.</div>
+                     <div class="note-contenu editor" data-id="note-11">[11] Il est demandé.</div>
+                     <div class="note-contenu editor" data-id="note-12">[12] Que qui fait le fou.</div>
+                     <div class="note-contenu editor" data-id="note-13">[13] Par Dieu.</div>
+                     <div class="note-contenu editor" data-id="note-14">[14] à ce que&nbsp;: le pronom " je " constitue une syllabe de
+                        							trop.</div>
+                     <div class="note-contenu editor" data-id="note-15">[15] éprouvé, fatigué.</div>
+                     <div class="note-contenu editor" data-id="note-16">[16] dans une mauvaise passe.</div>
+                     <div class="note-contenu editor" data-id="note-17">[17] moqueries.</div>
+                     <div class="note-contenu editor" data-id="note-18">[18] confessé par.</div>
+                     <div class="note-contenu editor" data-id="note-19">[19] si je le trouve.</div>
+                     <div class="note-contenu editor" data-id="note-20">[20] En voici une nouvelle (une bonne).</div>
+                     <div class="note-contenu editor" data-id="note-21">[21] Dieu.</div>
+                     <div class="note-contenu editor" data-id="note-22">[22] secoure.</div>
+                     <div class="note-contenu editor" data-id="note-23">[23] foire normande.</div>
+                     <div class="note-contenu editor" data-id="note-24">[24] inversion comique.</div>
+                     <div class="note-contenu editor" data-id="note-25">[25] tissu précieux.</div>
+                     <div class="note-contenu editor" data-id="note-26">[26] largeur.</div>
+                     <div class="note-contenu editor" data-id="note-27">[27] Par Dieu.</div>
+                     <div class="note-contenu editor" data-id="note-28">[28] singe (bête).</div>
+                     <div class="note-contenu editor" data-id="note-29">[29] lire comme.</div>
+                     <div class="note-contenu editor" data-id="note-30">[30] demeure.</div>
+                     <div class="note-contenu editor" data-id="note-31">[31] mal.</div>
+                     <div class="note-contenu editor" data-id="note-32">[32] Tu m’as achevé.</div>
+                     <div class="note-contenu editor" data-id="note-33">[33] ignorants.</div>
+                     <div class="note-contenu editor" data-id="note-34">[34] Entendons.</div>
+                  </div>
+               </div>
+            </div>
+         </div>
+      </div><script>
+			document.addEventListener('DOMContentLoaded', function() {
+			
+			function repositionNotes(container) {
+			const triggers = Array.from(container.querySelectorAll('.note-trigger'));
+			const notesContainer = container.querySelector('.notes-container');
+			const isGlobalNotesHidden = container.classList.contains('notes-hidden');
+			const currentMode = document.body.getAttribute('data-view-mode') || 'miroir';
+			
+			if (!notesContainer) return;
+			
+			const containerRect = container.getBoundingClientRect();
+			const containerTopInPage = containerRect.top + window.scrollY;
+			
+			// Première passe : calculer le top idéal de chaque note visible
+			// et stocker sa position visuelle réelle pour tri ultérieur.
+			const items = [];
+			
+			triggers.forEach(trigger => {
+			const noteId = trigger.getAttribute('data-id');
+			const note = notesContainer.querySelector(`.note-contenu[data-id="${noteId}"]`);
+			if (!note) return;
+			
+			// Masquer les notes qui n'appartiennent pas au mode d'affichage actuel
+			if ((currentMode === 'source' && note.classList.contains('target')) ||
+			(currentMode === 'target' && note.classList.contains('source'))) {
+			note.style.display = 'none';
+			trigger.style.display = 'none';
+			note.classList.remove('visible');
+			return;
+			}
+			
+			const isAlwaysVisible = note.classList.contains('author') || note.classList.contains('link');
+			const shouldShow = isAlwaysVisible || !isGlobalNotesHidden;
+			
+			if (shouldShow) {
+			note.style.display = 'block';
+			note.classList.add('visible');
+			trigger.style.display = 'inline';
+			
+			const triggerRect = trigger.getBoundingClientRect();
+			const triggerTopInPage = triggerRect.top + window.scrollY;
+			const relativeTriggerTop = triggerTopInPage - containerTopInPage;
+			const idealTop = relativeTriggerTop + (triggerRect.height / 2) - (note.offsetHeight / 2);
+			
+			items.push({
+			note,
+			idealTop,
+			noteHeight: note.offsetHeight,
+			// Position visuelle réelle du trigger, utilisée pour trier
+			// les notes dans l'ordre de lecture visuel indépendamment de
+			// l'ordre DOM (en miroir : d'abord tous les .source, puis tous
+			// les .target, alors qu'ils sont intercalés visuellement).
+			visualTop: triggerTopInPage,
+			});
+			} else {
+			note.style.display = 'none';
+			note.classList.remove('visible');
+			trigger.style.display = isAlwaysVisible ? 'inline' : 'none';
+			}
+			});
+			
+			// Tri par position verticale réelle du trigger dans la page.
+			// Sans ce tri, lastBottom est avancé par toute la colonne source avant
+			// de traiter la colonne target, ce qui repoussait les notes "b" sous
+			// la dernière note "a" (ex : 2b/3b/4b/5b apparaissaient après 15a).
+			items.sort((a, b) => a.visualTop - b.visualTop);
+			
+			// Deuxième passe : placement séquentiel avec un seul curseur lastBottom.
+			// Les notes des deux colonnes s'intercalent dans l'ordre visuel et se
+			// poussent mutuellement vers le bas sans jamais se superposer.
+			let lastBottom = 0;
+			
+			items.forEach(({ note, idealTop, noteHeight }) => {
+			const finalTop = Math.max(idealTop, lastBottom);
+			note.style.top = finalTop + 'px';
+			lastBottom = finalTop + noteHeight + 8;
+			});
+			
+			notesContainer.style.minHeight = lastBottom + 'px';
+			}
+			
+			function refreshAllNotes() {
+			document.querySelectorAll('.texte-avec-notes').forEach(container => {
+			if (container.offsetParent !== null) {
+			repositionNotes(container);
+			}
+			});
+			}
+			
+			function initToggleBtn() {
+			const btn = document.getElementById('toggle-all-notes-button');
+			if (!btn) return;
+			
+			const containers = document.querySelectorAll('.texte-avec-notes');
+			const didascalicElements = document.querySelectorAll('span.didaType, h2.didaType, div.didaType');
+			
+			didascalicElements.forEach(el => { el.style.display = 'none'; });
+			containers.forEach(c => { c.classList.add('notes-hidden'); });
+			btn.textContent = 'Afficher les notes';
+			
+			btn.addEventListener('click', function() {
+			const isCurrentlyHidden =
+			(didascalicElements.length > 0 && didascalicElements[0].style.display === 'none') ||
+			containers[0].classList.contains('notes-hidden');
+			
+			if (isCurrentlyHidden) {
+			didascalicElements.forEach(el => el.style.display = '');
+			containers.forEach(c => c.classList.remove('notes-hidden'));
+			this.textContent = 'Masquer les notes';
+			} else {
+			didascalicElements.forEach(el => el.style.display = 'none');
+			containers.forEach(c => c.classList.add('notes-hidden'));
+			this.textContent = 'Afficher les notes';
+			}
+			requestAnimationFrame(refreshAllNotes);
+			});
+			}
+			
+			function initAccordions() {
+			document.querySelectorAll('.accordion').forEach(acc => {
+			acc.addEventListener('click', function() {
+			this.classList.toggle('active');
+			const panel = this.nextElementSibling;
+			if (panel) {
+			const isOpen = panel.style.display === 'block';
+			panel.style.display = isOpen ? 'none' : 'block';
+			if (!isOpen) {
+			requestAnimationFrame(() => {
+			panel.querySelectorAll('.texte-avec-notes').forEach(repositionNotes);
+			});
+			}
+			}
+			});
+			});
+			}
+			
+			function initViewSwitcher() {
+			const regViewBtn = document.getElementById('reg-view');
+			const origViewBtn = document.getElementById('orig-view');
+			if (!regViewBtn || !origViewBtn) return;
+			
+			function toggleClassForSelector(selector, className, shouldAdd) {
+			document.querySelectorAll(selector).forEach(el => {
+			el.classList.toggle(className, shouldAdd);
+			});
+			}
+			
+			function switchView() {
+			const isRegView = document.getElementById('reg-view').checked;
+			toggleClassForSelector('.orig',  'view', !isRegView);
+			toggleClassForSelector('.reg',   'view',  isRegView);
+			toggleClassForSelector('.abbr',  'view', !isRegView);
+			toggleClassForSelector('.expan', 'view',  isRegView);
+			toggleClassForSelector('.sic',   'view', !isRegView);
+			toggleClassForSelector('.corr',  'view',  isRegView);
+			requestAnimationFrame(refreshAllNotes);
+			}
+			
+			switchView();
+			regViewBtn.addEventListener('change', switchView);
+			origViewBtn.addEventListener('change', switchView);
+			}
+			
+			// Gestion de l'italique pour les éléments spécifiques
+			document.querySelectorAll('span.title, span.mentioned, span.foreignLang, p.foreignLang').forEach(span => {
+			const parent = span.parentElement;
+			const computedStyle = window.getComputedStyle(parent).fontStyle;
+			span.style.fontStyle = computedStyle === 'italic' ? 'normal' : 'italic';
+			});
+			
+			function initTextDisplaySwitcher() {
+			const select = document.getElementById('text-display-select');
+			if (!select) return;
+			
+			// Force le menu sur "miroir" au chargement pour éviter
+			// qu'une ancienne sélection ne soit conservée au refresh
+			select.value = 'miroir';
+			
+			function applyDisplayMode(mode) {
+			document.body.setAttribute('data-view-mode', mode);
+			requestAnimationFrame(refreshAllNotes);
+			}
+			
+			select.addEventListener('change', function() {
+			applyDisplayMode(this.value);
+			});
+			
+			applyDisplayMode(select.value);
+			}
+			
+			// --- INITIALISATION GLOBALE ---
+			initTextDisplaySwitcher();
+			initToggleBtn();
+			initAccordions();
+			initViewSwitcher();
+			
+			window.addEventListener('scroll', () => requestAnimationFrame(refreshAllNotes));
+			window.addEventListener('resize', () => requestAnimationFrame(refreshAllNotes));
+			window.addEventListener('load', refreshAllNotes);
+			
+			refreshAllNotes();
+			});
+		</script></body>
+</html>
